@@ -1,1 +1,1 @@
-Welcome to the cube-xx wiki!
+see sidebar for pages
