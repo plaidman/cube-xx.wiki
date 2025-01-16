@@ -1,0 +1,21 @@
+- play around with apps
+    - bluetooth
+        - ps4 controller
+        - headphones
+    - youtube
+    - gplove
+    - scrappy
+    - spotify
+- scrape for folder images
+    - document good xml layout
+- bezel options
+    - https://github.com/drkhrse/drkhrse_bezels_rgb30
+    - other bezel packs that I downloaded
+- pirates for genesis
+- compare flashback for genesis vs portmaster
+- what are cdiox shaders for retroarch
+- remove spotify portmaster
+- buy hdmi adapter
+- buy wired headphones
+- look into lzdoom or gzdoom
+- screensaver/attract app with images and video files
