@@ -1,5 +1,17 @@
-### Ship of Harkinian 2
-manual config changes
+## Ship of Harkinian 2
+in 2ship2harkinian.json, in gSettings block add the following:
 
-### Sega CD
-manual config changes
+```
+"AdvancedResolution": {
+    "Enabled": 1,
+    "AspectRatioX": 4.0,
+    "AspectRatioY": 3.0
+},
+```
+
+## Sega CD
+```
+FullScreen=false  # remove repeated framebuffer
+GameType=1        # origins plus
+ScalingMode=3     # bilinear scaling
+```
