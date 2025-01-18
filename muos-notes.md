@@ -1,4 +1,4 @@
-### settings
+## settings
 - device startup resume
 - background music general
 - turn off joystick LEDs
@@ -8,12 +8,12 @@
 - change gba core to mgba
 - remove dot files
 
-### apps
+## apps
 - scrappy
 - gplove
 - spotify
 
-### fixes
+## fixes
 - picodrive 32x lag
 - RA core overrides being overwritten
 - drastic layouts
