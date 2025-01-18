@@ -28,7 +28,6 @@
 - [gplove](https://discord.com/channels/1152022492001603615/1294750255518187634)
 - [spotify](https://discord.com/channels/1152022492001603615/1279117793488273552)
 - [bluetooth](https://github.com/nvcuong1312/bltMuos/releases)
-- [youtube](https://github.com/nvcuong1312/YtMuos/releases)
 
 ## fixes
 - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
