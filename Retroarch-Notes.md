@@ -1,4 +1,4 @@
-### retroarch settings
+### Retroarch Settings
 - input
     - aux sensor input: off (tilt)
     - hotkeys:
@@ -26,7 +26,7 @@
 - latency settings
     - run ahead as allowed
 
-### good shader combinations
+### Shader Combinations
 - crt shader: crt -> fakelottes
     - shadowmask: 1
     - intensity: 0
@@ -39,7 +39,7 @@
 - lcd shader: sharp shimmerless -> sharp shimmerless grid
     - opacity: .20
 
-### core settings
+### Core Settings
 - fceumm
     - overclock: 2x postrender
     - crop overscan where needed
