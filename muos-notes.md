@@ -9,11 +9,11 @@
 - remove dot files
 
 ### apps
-- bluetooth
-- youtube
 - scrappy
 - gplove
+- spotify
 
 ### fixes
-- picodrive 32x fix
-- drastic layout fix
+- picodrive 32x lag
+- RA core overrides being overwritten
+- drastic layouts
