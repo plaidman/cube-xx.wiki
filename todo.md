@@ -2,9 +2,6 @@
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
 
-- pirates for genesis
-- compare flashback for genesis vs portmaster
-
 - buy hdmi adapter
 - buy wired headphones
 
