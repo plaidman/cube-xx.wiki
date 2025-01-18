@@ -1,4 +1,4 @@
-## settings
+## Settings
 - general settings
     - background music: global
     - device startup: resume
@@ -17,19 +17,19 @@
 - tasks
     - remove dot files
 
-## themes
+## Themes
 - [minuified](https://github.com/hmcneill46/muOS-MinUIfied-Theme-Generator/releases)
 - [roundient](https://discord.com/channels/1152022492001603615/1322634115639676988)
 - [catos](https://discord.com/channels/1152022492001603615/1300523833337581568)
 - [pico8](https://github.com/jimmyfinazzo/PICO-Cube/releases)
 
-## apps
+## Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
 - [gplove](https://discord.com/channels/1152022492001603615/1294750255518187634)
 - [spotify](https://discord.com/channels/1152022492001603615/1279117793488273552)
 - [bluetooth](https://github.com/nvcuong1312/bltMuos/releases)
 
-## fixes
+## Fixes
 - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
 - [RA core overrides being overwritten](https://discord.com/channels/1152022492001603615/1180080879666733127/1325606607337295892)
 - [drastic layouts](https://discord.com/channels/1152022492001603615/1180080879666733127/1325624610699345970)
