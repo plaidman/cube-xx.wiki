@@ -3,7 +3,7 @@
     - other bezel packs that I downloaded
 - buy hdmi adapter
 - buy wired headphones
-- look into lzdoom or gzdoom
+- look into gzdoom/crispy doom
     - https://github.com/plaidman/rgb10max/wiki/doom-loader
     - https://discord.com/channels/1122861252088172575/1183245393115484190/1249613046242869300
 - screensaver/attract app with images and video files
