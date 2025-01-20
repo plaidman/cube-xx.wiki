@@ -1,9 +1,6 @@
 - bezel options
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
-- buy hdmi adapter
-- buy wired headphones
-- backup scrappy configs
 - look into gzdoom/crispy doom
     - https://github.com/plaidman/rgb10max/wiki/doom-loader
     - https://discord.com/channels/1122861252088172575/1183245393115484190/1249613046242869300
@@ -16,3 +13,5 @@
     - cauldron crisis
     - you struck gold
     - takara cards
+- buy hdmi adapter
+- buy wired headphones
