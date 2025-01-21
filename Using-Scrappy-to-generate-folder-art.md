@@ -46,7 +46,7 @@ In scrappy, go to `advanced tools`, then `run custom import` to pull all of thes
 
 ### 4. Generate the artwork.
 
-In scrappy's main menu, press select to make sure that your fake unused category is checked. You may have to `rescan folders` if your folder is missing. Back in the scrappy main menu, pick your desired layout, and `start scraping`. When scraping is finished you can take all files and folders from `/sdcard/muos/info/catalogue/The 3DO Company - 3DO` and paste them into `/sdcard/muos/info/catalogue/Folder`.
+In scrappy's main menu, press select to make sure that your fake unused category is checked. You may have to `rescan folders` if your folder is missing. Back in the scrappy main menu, pick your desired layout, and `start scraping`. When scraping is finished you can take all files and folders from `/sdcard/muos/info/catalogue/The 3DO Company - 3DO/box` and paste them into `/sdcard/muos/info/catalogue/Folder/box`.
 
 ### example results for CubeXX
 - [import covers](https://github.com/plaidman/cube-xx/tree/main/scrappy/folder-art/import/3do/covers)
