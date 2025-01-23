@@ -13,5 +13,6 @@
     - cauldron crisis
     - you struck gold
     - takara cards
+    - v-hunter
 - buy hdmi adapter
 - buy wired headphones
