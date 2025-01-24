@@ -2,6 +2,12 @@
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
+- test ports
+    - prod duokutsu-rs
+    - gzdoom
+    - wolfenstein
+- test prod drastic vs upstream version
+- 2 new gba games
 - screensaver/attract app with images and video files
 - portmaster ideas
     - possession
