@@ -2,13 +2,12 @@
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
-- test ports
-    - prod duokutsu-rs
-    - gzdoom
-    - wolfenstein
+- test doom engines port
 - test prod drastic vs upstream version
-- 2 new gba games
-- screensaver/attract app with images and video files
+
+- muos app
+    - screensaver/attract app with images and video files
+
 - portmaster ideas
     - possession
     - wizard school dropout
@@ -16,5 +15,6 @@
     - you struck gold
     - takara cards
     - v-hunter
-- buy hdmi adapter
-- buy wired headphones
+- shopping list
+    - buy hdmi adapter
+    - buy wired headphones
