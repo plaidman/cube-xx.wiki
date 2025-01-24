@@ -32,7 +32,8 @@
 - [bluetooth](https://github.com/nvcuong1312/bltMuos/releases)
 
 ## Fixes
-- [all are catalogued here](https://github.com/plaidman/cube-xx/tree/main/aw-banana%20fixes)
+- [aggregated fix archive](https://github.com/plaidman/cube-xx/blob/main/aw-banana-fixes/aw-banana-fixes.zip)
+- [charging after sleep](https://discord.com/channels/1152022492001603615/1180080911434399744/1332369730111017002)
 - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
 - [RA core overrides being overwritten](https://discord.com/channels/1152022492001603615/1180080879666733127/1325606607337295892)
 - [drastic layouts](https://discord.com/channels/1152022492001603615/1180080879666733127/1325624610699345970)
