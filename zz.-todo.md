@@ -1,11 +1,7 @@
 - bezel options
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
-- look into gzdoom/crispy doom
-    - https://github.com/plaidman/rgb10max/wiki/doom-loader
-    - https://discord.com/channels/1122861252088172575/1183245393115484190/1249613046242869300
-    - https://discord.com/channels/1122861252088172575/1183245393115484190/1290182427154583583
-    - https://discord.com/channels/1122861252088172575/1183245393115484190/1243989799350833182
+    - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - screensaver/attract app with images and video files
 - portmaster ideas
     - possession
