@@ -33,8 +33,8 @@
 
 ## Fixes
 - [aggregated fix archive](https://github.com/plaidman/cube-xx/blob/main/aw-banana-fixes/aw-banana-fixes.zip)
-- [charging after sleep](https://discord.com/channels/1152022492001603615/1180080911434399744/1332369730111017002)
-- [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
-- [RA core overrides being overwritten](https://discord.com/channels/1152022492001603615/1180080879666733127/1325606607337295892)
-- [drastic layouts](https://discord.com/channels/1152022492001603615/1180080879666733127/1325624610699345970)
-- [cube XX speaker swap](https://discord.com/channels/1152022492001603615/1296253679401177180/1330681536038834304)
+    - [charging after sleep](https://discord.com/channels/1152022492001603615/1180080911434399744/1332369730111017002)
+    - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
+    - [RA core overrides being overwritten](https://discord.com/channels/1152022492001603615/1180080879666733127/1325606607337295892)
+    - [drastic layouts](https://discord.com/channels/1152022492001603615/1180080879666733127/1325624610699345970)
+    - [cube XX speaker swap](https://discord.com/channels/1152022492001603615/1296253679401177180/1330681536038834304)
