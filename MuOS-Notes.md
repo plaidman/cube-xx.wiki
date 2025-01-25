@@ -5,7 +5,7 @@
 - interface options
     - battery, network, clock: theme dependent
     - content box art: front
-    - art alignment: middle right
+    - art alignment: center
     - folder item count: disabled
     - menu counter folder/file: disabled
 - change default cores
