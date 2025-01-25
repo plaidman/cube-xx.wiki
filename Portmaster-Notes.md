@@ -13,8 +13,10 @@ in 2ship2harkinian.json, in gSettings block add the following:
 ```
 
 ## Sega CD
+in settings.ini
+
 ```
-FullScreen=false  # remove repeated framebuffer
 GameType=1        # origins plus
+FullScreen=false  # remove repeated framebuffer
 ScalingMode=3     # bilinear scaling
 ```
