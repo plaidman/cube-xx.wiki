@@ -10,7 +10,7 @@
     - menu counter folder/file: disabled
 - change default cores
     - gba -> mgba
-    - fbneo -> non-xtreme
+    - fbneo -> non-amped
     - pico8 -> external
 - apps
     - rgb controller: turn off controller leds
