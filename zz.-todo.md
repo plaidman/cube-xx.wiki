@@ -3,11 +3,9 @@
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - test doom engines port
-- test prod drastic vs upstream version
-
+- test drastic fix script
 - muos app
     - screensaver/attract app with images and video files
-
 - portmaster ideas
     - possession
     - wizard school dropout
@@ -15,6 +13,7 @@
     - you struck gold
     - takara cards
     - v-hunter
+    - demonstier
 - shopping list
     - buy hdmi adapter
     - buy wired headphones
