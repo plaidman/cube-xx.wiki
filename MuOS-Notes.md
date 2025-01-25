@@ -4,8 +4,8 @@
     - device startup: resume
 - interface options
     - battery, network, clock: theme dependent
-    - content box art: front
-    - art alignment: center
+    - content box art: fullscreen front
+    - art alignment: middle right
     - folder item count: disabled
     - menu counter folder/file: disabled
 - change default cores
