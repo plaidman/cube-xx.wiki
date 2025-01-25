@@ -4,6 +4,7 @@
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - test doom engines port
 - test drastic fix script
+- pack an archive with new scrappy template files
 - muos app
     - screensaver/attract app with images and video files
 - portmaster ideas
