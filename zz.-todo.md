@@ -3,12 +3,8 @@
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - test doom engines port
-- test drastic fix script
-- pack an archive with new scrappy template files
+- pack an archive with new catalog files
 - figure out where ddp2 isn't being populated into game names
-- scrappy folder icons
-    - gbc -> snes
-    - some other icon -> gbc
 - muos app
     - screensaver/attract app with images and video files
 - portmaster ideas
