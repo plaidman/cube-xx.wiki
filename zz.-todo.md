@@ -3,6 +3,7 @@
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - test doom engines port
+- discord user jairusus talking about ntp
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
