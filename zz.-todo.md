@@ -6,7 +6,7 @@
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
-- pack an archive with new catalog files
+    - pack an archive with catalog files
 - muos app
     - day/night mode
     - screensaver/attract app with images and video files
