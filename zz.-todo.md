@@ -3,9 +3,12 @@
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - test doom engines port
+- scrappy
+    - regenerate with right oriented artwork
+    - generate vectrex art
 - pack an archive with new catalog files
-- figure out where ddp2 isn't being populated into game names
 - muos app
+    - day/night mode
     - screensaver/attract app with images and video files
 - portmaster ideas
     - possession
