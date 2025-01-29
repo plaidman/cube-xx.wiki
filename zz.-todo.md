@@ -2,12 +2,17 @@
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
-- test doom engines port
-- discord user jairusus talking about ntp
+- portmaster testing
+    - doom engines
+    - aquaria
+    - doukutsu new binary
+    - perfect dark from the app
+    - crypt coin
+    - d-rally
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
-    - pack an archive with catalog files
+    - pack an archive with template files
 - muos app
     - day/night mode
     - screensaver/attract app with images and video files
