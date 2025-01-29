@@ -2,9 +2,10 @@
     - doom engines
     - aquaria
     - doukutsu new binary
-    - perfect dark from the app
+    - perfect dark (app)
     - crypt coin
     - d-rally
+    - faith demon siege (app)
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
