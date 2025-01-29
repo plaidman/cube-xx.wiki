@@ -1,7 +1,3 @@
-- bezel options
-    - https://github.com/drkhrse/drkhrse_bezels_rgb30
-    - other bezel packs that I downloaded
-    - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - portmaster testing
     - doom engines
     - aquaria
@@ -16,6 +12,10 @@
 - muos app
     - day/night mode
     - screensaver/attract app with images and video files
+- bezel options
+    - https://github.com/drkhrse/drkhrse_bezels_rgb30
+    - other bezel packs that I downloaded
+    - https://github.com/Vidnez/Boxart-Bezels/tree/master
 - portmaster ideas
     - possession
     - wizard school dropout
