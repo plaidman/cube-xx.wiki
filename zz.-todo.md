@@ -6,6 +6,7 @@
     - crypt coin
     - d-rally
     - faith demon siege (app)
+    - liz n laz
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
