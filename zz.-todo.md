@@ -8,6 +8,7 @@
     - faith demon siege (app)
     - liz n laz
     - zelda fop
+    - update soh and segacd to include manual changes
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
