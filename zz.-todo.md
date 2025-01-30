@@ -28,6 +28,7 @@
     - takara cards
     - v-hunter
     - demonstier
+    - nothing (game jam)
 - shopping list
     - buy hdmi adapter
     - buy wired headphones
