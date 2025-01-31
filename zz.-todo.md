@@ -1,14 +1,8 @@
 - portmaster testing
     - doom engines
-    - aquaria
-    - doukutsu new binary
-    - perfect dark (app)
-    - crypt coin
-    - d-rally
-    - faith demon siege (app)
-    - liz n laz
-    - zelda fop
-    - update soh and segacd to include manual changes
+    - update soh and segacd archives to include manual changes
+    - coin crypt from app
+    - archive all test files
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
