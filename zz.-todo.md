@@ -1,8 +1,3 @@
-- portmaster testing
-    - doom engines
-    - update soh and segacd archives to include manual changes
-    - coin crypt from app
-    - archive all test files
 - scrappy
     - regenerate with right oriented artwork
     - generate vectrex art
