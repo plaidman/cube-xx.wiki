@@ -3,7 +3,6 @@
     - generate vectrex art
     - pack an archive with template files
 - muos app
-    - day/night mode
     - screensaver/attract app with images and video files
 - bezel options
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
