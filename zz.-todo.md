@@ -1,7 +1,12 @@
-- scrappy
-    - regenerate with right oriented artwork
-    - generate vectrex art
-    - pack an archive with template files
+- portmaster apps
+    - salvagette
+    - micro platformer
+    - doom engines
+    - descent from arkov's tower
+    - I wanna lockpick (discord)
+    - finding paradise
+    - interstate drifter 1999 (discord)
+- package up day/night mode app
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
