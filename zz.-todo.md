@@ -6,7 +6,12 @@
     - I wanna lockpick (discord)
     - finding paradise
     - interstate drifter 1999 (discord)
-- package up day/night mode app
+- day/night mode app
+    - write instructions in ini
+    - write instructions for discord
+    - package up app
+    - can we put tasks/init in sd2?
+    - if so, make sure archive takes that into considerations
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
