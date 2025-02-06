@@ -1,8 +1,8 @@
 - day/night mode app
     - write instructions for discord
     - package up app
-    - can we put tasks/init in sd2?
-    - if so, make sure archive takes that into considerations
+        - tasks are only sd1 (/mnt/mmc/MUOS/tasks/) (edit .sh files)
+        - init can be either sd1 or sd2 (/run/muos/storage/init)
     - fix bug: set to 0 on device startup
 - portmaster apps
     - aerofoil
