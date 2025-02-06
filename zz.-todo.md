@@ -5,14 +5,14 @@
     - if so, make sure archive takes that into considerations
     - fix bug: set to 0 on device startup
 - portmaster apps
-    - salvagette
-    - micro platformer
-    - doom engines
-    - descent from arkov's tower
-    - I wanna lockpick (discord)
-    - finding paradise
-    - interstate drifter 1999 (discord)
     - aerofoil
+    - descent from arkov's tower
+    - doom engines
+    - finding paradise
+    - I wanna lockpick (discord)
+    - interstate drifter 1999 (discord)
+    - micro platformer
+    - salvagette
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
