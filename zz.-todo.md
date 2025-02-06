@@ -1,3 +1,9 @@
+- day/night mode app
+    - write instructions for discord
+    - package up app
+    - can we put tasks/init in sd2?
+    - if so, make sure archive takes that into considerations
+    - fix bug: set to 0 on device startup
 - portmaster apps
     - salvagette
     - micro platformer
@@ -7,12 +13,6 @@
     - finding paradise
     - interstate drifter 1999 (discord)
     - aerofoil
-- day/night mode app
-    - write instructions for discord
-    - package up app
-    - can we put tasks/init in sd2?
-    - if so, make sure archive takes that into considerations
-    - fix bug: set to 0 on device startup
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
