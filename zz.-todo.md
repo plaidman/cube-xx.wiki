@@ -6,6 +6,7 @@
     - I wanna lockpick (discord)
     - finding paradise
     - interstate drifter 1999 (discord)
+    - aerofoil
 - day/night mode app
     - write instructions in ini
     - write instructions for discord
