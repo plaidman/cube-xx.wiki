@@ -1,7 +1,8 @@
 - day/night mode app
     - write instructions for discord
     - test archive
-- gg games
+- GBA games
+- rebuild SD2
 - portmaster apps
     - descent from arkov's tower
     - finding paradise
