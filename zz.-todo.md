@@ -1,7 +1,12 @@
 - day/night mode app
     - write instructions for discord
     - test archive
-- GBA games
+- new games
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
+    - grimace birthday (gbc)
+    - astebros (genesis)
+    - xenocrisis (other systems) (dreamcast)
 - rebuild SD2
 - portmaster apps
     - descent from arkov's tower
