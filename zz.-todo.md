@@ -1,6 +1,7 @@
 - day/night mode app
     - write instructions for discord
     - test archive
+- gg games
 - portmaster apps
     - descent from arkov's tower
     - finding paradise
