@@ -1,9 +1,10 @@
 - day/night mode app
+    - find a good location for log file
+    - find a good location for ini file
     - write instructions for discord
     - package up app
         - tasks are only sd1 (/mnt/mmc/MUOS/tasks/) (edit .sh files)
         - init can be either sd1 or sd2 (/run/muos/storage/init)
-    - fix bug: set to 0 on device startup
 - portmaster apps
     - aerofoil
     - descent from arkov's tower
