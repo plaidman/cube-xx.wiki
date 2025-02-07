@@ -8,6 +8,7 @@
     - astebros (genesis)
     - xenocrisis (other systems) (dreamcast)
 - rebuild SD2
+- caves of qud stuff
 - portmaster apps
     - descent from arkov's tower
     - finding paradise
