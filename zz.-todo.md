@@ -1,18 +1,11 @@
 - day/night mode app
-    - find a good location for log file
-    - find a good location for ini file
     - write instructions for discord
-    - package up app
-        - tasks are only sd1 (/mnt/mmc/MUOS/tasks/) (edit .sh files)
-        - init can be either sd1 or sd2 (/run/muos/storage/init)
+    - test archive
 - portmaster apps
-    - aerofoil
     - descent from arkov's tower
-    - doom engines
     - finding paradise
     - I wanna lockpick (discord)
     - interstate drifter 1999 (discord)
-    - micro platformer
     - salvagette
 - muos app
     - screensaver/attract app with images and video files
