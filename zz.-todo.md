@@ -1,9 +1,6 @@
 - day/night mode app
     - write instructions for discord
     - test archive
-- new games
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
 - rebuild SD2
 - caves of qud stuff
 - portmaster apps
@@ -12,6 +9,9 @@
     - I wanna lockpick (discord)
     - interstate drifter 1999 (discord)
     - salvagette
+- new games
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
