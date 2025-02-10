@@ -30,6 +30,7 @@
 - [gplove](https://discord.com/channels/1152022492001603615/1294750255518187634)
 - [spotify](https://discord.com/channels/1152022492001603615/1279117793488273552)
 - [bluetooth](https://github.com/nvcuong1312/bltMuos/releases)
+- [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
 ## Fixes
 - [charging after sleep](https://discord.com/channels/1152022492001603615/1180080911434399744/1332369730111017002)
