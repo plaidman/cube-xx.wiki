@@ -1,14 +1,16 @@
 - day/night mode app
-    - write instructions for discord
-    - test archive
-- rebuild SD2
-- caves of qud stuff
+    - sunrise/sunset api
+    - save and cache once per day
+    - round to the nearest 10 mins
 - portmaster apps
     - descent from arkov's tower
     - finding paradise
     - I wanna lockpick (discord)
     - interstate drifter 1999 (discord)
     - salvagette
+    - halflife 2
+    - halflife 1
+    - portal
 - new games
     - project neon (neo geo)
     - vengeance hunters (neo geo)
