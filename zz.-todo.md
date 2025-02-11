@@ -5,6 +5,7 @@
     - fix the icon
 - portmaster apps
     - blood
+    - dice catcher
     - doom + doom 2
     - doom 3
     - finding paradise
