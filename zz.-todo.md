@@ -12,6 +12,8 @@
     - halflife 1
     - portal
     - doom + doom 2
+    - ufo 50
+    - doom 3
 - new games
     - project neon (neo geo)
     - vengeance hunters (neo geo)
