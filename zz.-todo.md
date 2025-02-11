@@ -9,8 +9,11 @@
     - salvagette
     - doom + doom 2
     - ufo 50
+    - blood
+    - shadow warrior
     - doom 3
     - pip flip paradise
+    -   -----
     - descent from arkov's tower
     - halflife 2
     - halflife 1
