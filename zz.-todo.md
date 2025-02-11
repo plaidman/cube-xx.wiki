@@ -4,16 +4,16 @@
     - round to the nearest 10 mins
     - fix the icon
 - portmaster apps
+    - blood
+    - doom + doom 2
+    - doom 3
     - finding paradise
+    - salvagette
+    - shadow warrior
+    - ufo 50
     - I wanna lockpick (discord)
     - interstate drifter 1999 (discord)
-    - salvagette
-    - doom + doom 2
-    - ufo 50
-    - blood
-    - shadow warrior
-    - doom 3
-    - pip flip paradise
+    - pip flip paradise (discord)
     - later
         - descent from arkov's tower
         - halflife 2
