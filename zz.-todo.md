@@ -2,6 +2,7 @@
     - sunrise/sunset api
     - save and cache once per day
     - round to the nearest 10 mins
+    - fix the icon
 - portmaster apps
     - finding paradise
     - I wanna lockpick (discord)
