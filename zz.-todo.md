@@ -8,6 +8,7 @@
     - doom + doom 2
     - doom 3
     - finding paradise
+    - ion fury
     - salvagette
     - shadow warrior
     - ufo 50
