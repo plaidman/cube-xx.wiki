@@ -6,22 +6,24 @@
 - portmaster apps
     - blood
     - dice catcher
-    - doom + doom 2
     - doom 3
-    - finding paradise
+    - doom engines
+    - interstate drifter
     - ion fury
+    - I wanna lockpick
+    - jedi academy
+    - jedi outcast
+    - pip flip paradise
     - salvagette
     - shadow warrior
     - ufo 50
-    - I wanna lockpick (discord)
-    - interstate drifter 1999 (discord)
-    - pip flip paradise (discord)
     - later
+        - finding paradise
         - descent from arkov's tower
         - halflife 2
         - halflife 1
         - portal
-- new games
+- new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
 - muos app
