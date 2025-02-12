@@ -4,18 +4,12 @@
     - round to the nearest 10 mins
     - fix the icon
 - portmaster apps
-    - blood
     - dice catcher
-    - doom 3
+    - fix blood
+    - eduke engine tame window size fixes
     - doom engines
-    - interstate drifter
-    - ion fury
-    - I wanna lockpick
     - jedi academy
     - jedi outcast
-    - pip flip paradise
-    - salvagette
-    - shadow warrior
     - ufo 50
     - later
         - finding paradise
