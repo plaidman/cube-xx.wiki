@@ -6,11 +6,9 @@
 - portmaster apps
     - dice catcher
     - fix blood
+    - interstate drifter hyperdrive
     - eduke engine tame window size fixes
     - doom engines
-    - jedi academy
-    - jedi outcast
-    - ufo 50
     - later
         - finding paradise
         - descent from arkov's tower
