@@ -3,6 +3,7 @@
     - save and cache once per day
     - round to the nearest 10 mins
     - fix the icon
+    - brightness
 - portmaster apps
     - dice catcher
     - fix blood
