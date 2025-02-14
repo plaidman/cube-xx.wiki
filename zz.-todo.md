@@ -7,9 +7,7 @@
 - portmaster apps
     - dice catcher
     - fix blood
-    - interstate drifter hyperdrive
     - eduke engine tame window size fixes
-    - doom engines
     - later
         - finding paradise
         - descent from arkov's tower
