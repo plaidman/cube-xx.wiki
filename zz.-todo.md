@@ -6,14 +6,12 @@
     - brightness
 - portmaster apps
     - dice catcher
-    - fix blood
+    - hammerwatch
+    - grelox
+    - halflife 1
+- fix portmaster
+    - blood
     - eduke engine tame window size fixes
-    - later
-        - finding paradise
-        - descent from arkov's tower
-        - halflife 2
-        - halflife 1
-        - portal
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
