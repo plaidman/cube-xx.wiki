@@ -10,6 +10,7 @@
     - grelox
     - halflife 1
     - two die
+    - update shopping list spreadsheet
 - fix portmaster
     - blood
     - eduke engine tame window size fixes
