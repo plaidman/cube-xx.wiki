@@ -9,6 +9,7 @@
     - hammerwatch
     - grelox
     - halflife 1
+    - two die
 - fix portmaster
     - blood
     - eduke engine tame window size fixes
