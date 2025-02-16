@@ -5,13 +5,10 @@
     - fix the icon
     - brightness
 - portmaster apps
-    - dice catcher
-    - hammerwatch
-    - grelox
-    - halflife 1
-    - two die
-    - update shopping list spreadsheet
+    - night of el chupacabra
 - fix portmaster
+    - update shopping list spreadsheet
+    - two die
     - blood
     - eduke engine tame window size fixes
 - new roms
