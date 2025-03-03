@@ -6,14 +6,15 @@
     - brightness
 - portmaster apps
     - night of el chupacabra
+- vectrex artwork
+- new roms
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
+    - naomi ikaruga
 - fix portmaster
     - update shopping list spreadsheet
     - two die
     - blood
-    - eduke engine tame window size fixes
-- new roms
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
 - muos app
     - screensaver/attract app with images and video files
 - bezel options
@@ -32,4 +33,3 @@
     - nothing (game jam)
 - shopping list
     - buy hdmi adapter
-    - buy wired headphones
