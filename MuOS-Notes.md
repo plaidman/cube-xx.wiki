@@ -6,8 +6,8 @@
     - content box art: fullscreen front
     - art alignment: middle right
 - change default cores
-    - gba -> mgba
-    - fbneo -> non-amped
+    - dreamcast -> flycast (external)
+    - arcade -> fbneo (non-amped)
     - pico8 -> external
 - apps
     - rgb controller: turn off controller leds
