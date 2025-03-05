@@ -18,6 +18,10 @@
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
+    - fire red rocket
+    - perfect fire red
+    - ash grey
+    - adventure red
 - fix portmaster
     - two die
     - blood
