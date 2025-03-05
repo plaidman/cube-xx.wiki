@@ -14,6 +14,7 @@
     - brightness
 - portmaster apps
     - night of el chupacabra
+    - annulus
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
