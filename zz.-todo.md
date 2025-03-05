@@ -1,3 +1,8 @@
+- muos backup artwork, networks
+- external flycast
+    - load app directly
+    - make sure bios are good
+    - why isn't naomi ikaruga working?
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
@@ -6,13 +11,10 @@
     - brightness
 - portmaster apps
     - night of el chupacabra
-- vectrex artwork
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
-    - naomi ikaruga
 - fix portmaster
-    - update shopping list spreadsheet
     - two die
     - blood
 - muos app
