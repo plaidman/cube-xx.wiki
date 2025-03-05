@@ -1,5 +1,7 @@
 - muos backup artwork, networks
-- test aw-banana dreamcast gameplay speed.
+- retroarch flycast speed issues
+    - `video_fullscreen = "false"`
+    - aw-banana to see if the issue is present
 - external flycast
     - load app directly
     - make sure bios are good
