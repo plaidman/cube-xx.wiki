@@ -1,5 +1,10 @@
 ## Retroarch Settings
+- video
+    - scaling
+        - aspect ratio: core provided
 - input
+    - retropad binds
+        - analog to digital type: left analog
     - aux sensor input: off (tilt)
     - hotkeys:
         - hotkey enable: menu
