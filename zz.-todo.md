@@ -1,4 +1,5 @@
 - muos backup artwork, networks
+- test aw-banana dreamcast gameplay speed.
 - external flycast
     - load app directly
     - make sure bios are good
