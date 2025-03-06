@@ -1,27 +1,28 @@
-- muos backup artwork, networks
-- retroarch flycast speed issues
-    - `video_fullscreen = "false"`
-    - aw-banana to see if the issue is present
+- muos backup artwork, networks, saves
+- try new retroarch with ozone
 - external flycast
-    - load app directly
-    - make sure bios are good
+    - try to load app directly
+    - bilinear filtering?
     - why isn't naomi ikaruga working?
+        - bios? maybe try loading a game with no bios installed
+- pokemon patches
+    - fire red rocket
+    - perfect fire red
+    - ash grey
+    - adventure red
+- portmaster apps
+    - night of el chupacabra
+    - annulus
+    - mohaa
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
     - round to the nearest 10 mins
     - fix the icon
     - brightness
-- portmaster apps
-    - night of el chupacabra
-    - annulus
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
-    - fire red rocket
-    - perfect fire red
-    - ash grey
-    - adventure red
 - fix portmaster
     - two die
     - blood
