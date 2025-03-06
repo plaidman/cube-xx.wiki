@@ -2,7 +2,6 @@
     - muos backup artwork, networks, saves
     - unzip cartridge roms on ssd & rezip the archive
 - try new retroarch with ozone
-- unzip cartridge roms
 - external flycast
     - try to load app directly
     - bilinear filtering?
