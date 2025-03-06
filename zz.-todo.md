@@ -11,9 +11,13 @@
     - ash grey
     - adventure red
 - portmaster apps
+    - annulus*
+    - mohaa*
+    - meander land*
     - night of el chupacabra
-    - annulus
-    - mohaa
+    - dave dave dave
+    - sokobos
+    - entro pipes
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
