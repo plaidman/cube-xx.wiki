@@ -16,10 +16,10 @@
     - annulus (discord)
     - mohaa (discord)
     - meander land (discord)
-    - sokobos (steam, $4.99)
-    - night of el chupacabra
-    - dave dave dave
-    - entro pipes
+    - monolith (gog)
+    - night of el chupacabra (rtr)
+    - dave dave dave (rtr)
+    - entro pipes (rtr)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
