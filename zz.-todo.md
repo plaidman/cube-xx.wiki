@@ -13,12 +13,12 @@
     - ash grey
     - adventure red
 - portmaster apps
-    - annulus*
-    - mohaa*
-    - meander land*
+    - annulus (discord)
+    - mohaa (discord)
+    - meander land (discord)
+    - sokobos (steam, $4.99)
     - night of el chupacabra
     - dave dave dave
-    - sokobos
     - entro pipes
 - day/night mode app
     - sunrise/sunset api
