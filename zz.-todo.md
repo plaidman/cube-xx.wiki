@@ -44,6 +44,7 @@
     - wizard school dropout
     - cauldron crisis
     - you struck gold
+    - randomax
     - takara cards
     - v-hunter
     - demonstier
