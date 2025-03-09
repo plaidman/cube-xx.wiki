@@ -1,5 +1,10 @@
 ## Retroarch Settings
+- audio
+    - output
+        - driver: alsathread
 - video
+    - output
+        - threaded: on
     - scaling
         - aspect ratio: core provided
 - input
@@ -11,8 +16,7 @@
         - menu (toggle): X
         - quit: start
         - show fps: Y
-        - fast forward (toggle): remove (press y)
-        - fast forward (hold): right stick right
+        - fast forward (toggle): right stick right
         - slow motion (toggle): right stick down
         - rewind: right stick left
         - save state: R2 (right write)
