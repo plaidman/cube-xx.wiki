@@ -1,11 +1,6 @@
 - organize muos backups
     - muos backup artwork, networks, saves
     - unzip cartridge roms on ssd & rezip the archive
-- external flycast
-    - try to load app directly
-    - bilinear filtering?
-    - why isn't naomi ikaruga working?
-        - bios? maybe try loading a game with no bios installed
 - pokemon patches
     - fire red rocket
     - perfect fire red
@@ -14,6 +9,7 @@
 - portmaster apps
     - mohaa (discord)
     - monolith (gog)
+    - minecraft games (on the app)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
@@ -28,6 +24,7 @@
     - blood
 - muos app
     - screensaver/attract app with images and video files
+    - updated external flycast
 - bezel options
     - https://github.com/drkhrse/drkhrse_bezels_rgb30
     - other bezel packs that I downloaded
