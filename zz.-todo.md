@@ -1,6 +1,3 @@
-- organize muos backups
-    - muos backup artwork, networks, saves
-    - unzip cartridge roms on ssd & rezip the archive
 - pokemon patches
     - fire red rocket
     - perfect fire red
