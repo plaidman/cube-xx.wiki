@@ -10,6 +10,8 @@
     - mohaa (discord)
     - monolith (gog)
     - minecraft games (on the app)
+    - scrcpy (discord)
+    - grizzland (discord)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
