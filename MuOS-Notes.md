@@ -7,7 +7,7 @@
     - art alignment: middle right
 - change default cores
     - dreamcast -> flycast
-    - arcade -> fbneo (non-amped)
+    - arcade -> fbneo
     - pico8 -> external
 - apps
     - rgb controller: turn off controller leds
