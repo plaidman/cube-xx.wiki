@@ -6,7 +6,7 @@
     - content box art: fullscreen front
     - art alignment: middle right
 - change default cores
-    - dreamcast -> flycast (external)
+    - dreamcast -> flycast
     - arcade -> fbneo (non-amped)
     - pico8 -> external
 - apps
