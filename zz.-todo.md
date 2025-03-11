@@ -2,6 +2,7 @@
     - mohaa (discord)
     - monolith (gog)
     - minecraft games (on the app)
+    - caiden's quest (on the app)
     - scrcpy (discord)
     - grizzland (discord)
 - fix portmaster
