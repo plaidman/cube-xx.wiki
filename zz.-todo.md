@@ -1,8 +1,3 @@
-- pokemon patches
-    - fire red rocket
-    - perfect fire red
-    - ash grey
-    - adventure red
 - portmaster apps
     - mohaa (discord)
     - monolith (gog)
