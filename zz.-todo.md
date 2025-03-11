@@ -4,6 +4,10 @@
     - minecraft games (on the app)
     - scrcpy (discord)
     - grizzland (discord)
+- fix portmaster
+    - two die
+    - blood
+    - monolith
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
@@ -13,9 +17,6 @@
 - new roms
     - project neon (neo geo)
     - vengeance hunters (neo geo)
-- fix portmaster
-    - two die
-    - blood
 - muos app
     - screensaver/attract app with images and video files
     - updated external flycast
