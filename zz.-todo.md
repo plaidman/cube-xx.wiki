@@ -1,3 +1,6 @@
+- romhacks
+    - blazeblack  redux
+    - https://www.romhacking.net/hacks/8027/
 - portmaster apps
     - mohaa (discord)
     - monolith (gog)
