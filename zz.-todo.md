@@ -1,5 +1,5 @@
 - romhacks
-    - [blazeblack  redux](https://www.reddit.com/r/PokemonROMhacks/comments/tp3jg8/pokemon_blaze_black_2_and_volt_white_2_redux_has/)
+    - [blazeblack  redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
 - portmaster apps
     - mohaa (discord)
