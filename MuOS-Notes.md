@@ -13,6 +13,8 @@
     - rgb controller: turn off controller leds
 - tasks
     - remove dot files
+- edit hotkeys
+    - /opt/muos/device/<type or current>/control/hotkey.json
 
 ## Themes
 - [minuified](https://github.com/hmcneill46/muOS-MinUIfied-Theme-Generator/releases)
