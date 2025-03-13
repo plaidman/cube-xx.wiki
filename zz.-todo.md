@@ -8,6 +8,8 @@
     - caiden's quest (on the app)
     - scrcpy (discord)
     - grizzland (discord)
+    - surge protector classic (discord)
+    - blood x thirsty (discord)
 - fix portmaster
     - two die
     - blood
