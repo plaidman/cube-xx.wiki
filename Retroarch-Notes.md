@@ -1,10 +1,14 @@
 ## Retroarch Settings
-- audio
-    - output
-        - driver: alsathread
+- user interface
+    - appearance
+        - linear filter: on
+        - aspect ratio: 4:3
+        - lock aspect ratio: fill screen
+        - shadow effects: off
+        - ticker text speed: 4.0
 - video
     - output
-        - threaded: on
+        - threaded: on where necessary
     - scaling
         - aspect ratio: core provided
 - input
@@ -21,15 +25,11 @@
         - rewind: right stick left
         - save state: R2 (right write)
         - load state: L2 (left load)
-- user interface
-    - appearance
-        - linear filter: on
-        - ticker text speed: 3.0
 - saving
     - auto load/save state: on
 - throttle settings
     - rewind support: on
-    - rewind frames: 5
+    - rewind frames: 6
     - fast forward rate: 5x
     - slow motion rate: 3x
 - latency settings
