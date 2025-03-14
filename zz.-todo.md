@@ -11,6 +11,9 @@
     - grizzland (discord)
     - surge protector classic (discord)
     - blood x thirsty (discord)
+    - must have been the wind
+    - please don't touch anything
+    - firework
 - fix portmaster
     - two die
     - blood
