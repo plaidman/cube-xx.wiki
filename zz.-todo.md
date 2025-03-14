@@ -1,5 +1,3 @@
-- change temperature app to muxzip
-    - also use a different icon
 - add games
     - [blazeblack  redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
