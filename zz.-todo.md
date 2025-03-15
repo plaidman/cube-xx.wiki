@@ -1,5 +1,6 @@
 - muos fixes
     - picodrive
+    - advance boxart configuration
 - add games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
