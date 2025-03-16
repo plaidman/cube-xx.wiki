@@ -17,10 +17,7 @@
     - /opt/muos/device/<type or current>/control/hotkey.json
 
 ## Themes
-- [minuified](https://github.com/hmcneill46/muOS-MinUIfied-Theme-Generator/releases)
-- [roundient](https://discord.com/channels/1152022492001603615/1322634115639676988)
-- [catos](https://discord.com/channels/1152022492001603615/1300523833337581568)
-- [pico8](https://github.com/jimmyfinazzo/PICO-Cube/releases)
+- todo
 
 ## Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
@@ -31,10 +28,7 @@
 - [bluetooth](https://github.com/nvcuong1312/bltMuos/releases)
 - [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
-## AW Banana Fixes
-- [charging after sleep](https://discord.com/channels/1152022492001603615/1180080911434399744/1332369730111017002)
+## Pixie Fixes
 - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
-- [GBA overrides being overwritten](https://discord.com/channels/1152022492001603615/1180080879666733127/1325606607337295892)
-- [drastic layouts](https://discord.com/channels/1152022492001603615/1180080879666733127/1325624610699345970)
-- [cube XX speaker swap](https://discord.com/channels/1152022492001603615/1296253679401177180/1330681536038834304)
-- [drastic auto-save crashes](https://discord.com/channels/1152022492001603615/1332033370854658150/1332735860482904094)
+- [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
+- [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
