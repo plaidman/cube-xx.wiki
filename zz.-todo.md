@@ -2,6 +2,9 @@
     - see if zelda works on aw-banana
     - see if gbg runs better on aw-banana
     - test these in knulli too
+    - test 32x in knulli
+    - pull mgba and picodrive from knulli and test in muos
+    - same ^ for rocknix
 - muos fixes
     - picodrive running too slow
     - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
