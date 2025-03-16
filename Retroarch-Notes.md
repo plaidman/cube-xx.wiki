@@ -1,11 +1,15 @@
 ## Retroarch Settings
 - user interface
-    - appearance
+    - menu (at the bottom): ozone or rgui
+    - rgui appearance
         - linear filter: on
         - aspect ratio: 4:3
         - lock aspect ratio: fill screen
         - shadow effects: off
         - ticker text speed: 4.0
+    - ozone appearance
+        - collapse the sidebar: on
+        - color theme: gruvbox dark
 - video
     - output
         - threaded: on where necessary
