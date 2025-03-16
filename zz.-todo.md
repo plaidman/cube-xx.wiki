@@ -21,10 +21,16 @@
     - must have been the wind
     - please don't touch anything
     - firework
+    - super amazing wagon adventure
+    - sokobos
+    - dark sheep
+    - super glitter rush
 - fix portmaster
     - two die
     - blood
     - monolith
+    - sokobos
+    - dark sheep
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
