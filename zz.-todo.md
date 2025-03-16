@@ -1,6 +1,7 @@
 - muos fixes
     - picodrive running too slow
     - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
+    - [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
 - add games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
