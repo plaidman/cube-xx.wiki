@@ -1,6 +1,7 @@
 ### test candidates
 - testing goodboy galaxy to see if speed issues exist. test normal gameplay and the amount of fast forward I can achieve.
-- testing minish cap to see if the main menu gets stuck. https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877
+- testing minish cap to see if the main menu gets stuck.
+    - https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877
 
 ### test conditions
 - threaded video off
@@ -11,26 +12,33 @@
 - vsync on
 - audio sync on
 
-### hypothesis
-wondering if I can transfer cores from other CFWs, or if the issue exists with all cores, it may be a RA issue, possibly fixable with RA settings. current theory is the fake bios or pipewire audio driver might be causing the issues. those are the current differences between pixie and banana
+### known facts
+- rocknix and knulli run their cores at full speed and with accuracy
+    - both use alsathread and no bios.
+- banana runs the default core at full speed and with accuracy.
+    - it uses alsathread and no bios
+- pixie uses pipewire and has open-source bios by default
+- using the core from banana in pixie is inaccurate and slow
 
-### notes
-rocknix: cores can go in /tmp/cores
+### hypothesis
+- will modifying the bios make things run better in pixie?
+- will modifying the audio driver make things run better in pixie?
+- if neither of these work, will the cores from knulli or rocknix run better than pixie?
 
 ### results
 
-- opt 1 = pixie 1.20 pipewire/fake bios (defaults)
-- opt 2 = pixie 1.20 pipewire/real bios
-- opt 3 = pixie 1.20 pipewire/no bios
-- opt 4 = pixie 1.20 alsathread/fake bios
-- opt 5 = pixie 1.20 alsathread/real bios
-- opt 6 = pixie 1.20 alsathread/no bios
+- opt 1 = pipewire/fake bios (defaults)
+- opt 2 = pipewire/real bios
+- opt 3 = pipewire/no bios
+- opt 4 = alsathread/fake bios
+- opt 5 = alsathread/real bios
+- opt 6 = alsathread/no bios
 - first number is gbg fast forward speed
 - O = zelda doesn't freeze, X = zelda freezes
 
-|core   |version|opt 1|opt 2|opt 3|opt 4|opt 5|opt 6|opt 7|opt 8|opt 9|
-|-------|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|core   |version|opt 1|opt 2|opt 3|opt 4|opt 5|opt 6|
+|-------|-------|-----|-----|-----|-----|-----|-----|
 |rocknix|7813bca|     |     |     |     |     |     |
 |knulli |0.11.0 |     |     |     |     |     |     |
-|banana |b256448|     |     |     |     |     |     |
-|pixie  |0f39405|65/X |105/O|105/|     |     |     |
+|banana |b256448|65/X |     |     |     |     |     |
+|pixie  |0f39405|65/X |105/O|105/O|65/X |105/O|105/O|
