@@ -17,6 +17,7 @@
     - sokobos
     - dark sheep
     - super glitter rush
+    - cursed gem (discord)
 - fix portmaster
     - two die
     - blood
