@@ -42,3 +42,6 @@
 |knulli |0.11.0 |     |     |     |     |     |     |
 |banana |b256448|65/X |     |     |     |     |     |
 |pixie  |0f39405|65/X |105/O|105/O|65/X |105/O|105/O|
+
+### conclusion
+- normmatt open source bios appears to be causing these issues. removing it or using the real bios makes everything run great.
