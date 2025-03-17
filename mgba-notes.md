@@ -1,8 +1,8 @@
-###test candidates
+### test candidates
 - testing goodboy galaxy to see if speed issues exist. test normal gameplay and the amount of fast forward I can achieve.
 - testing minish cap to see if the main menu gets stuck.
 
-###test conditions
+### test conditions
 - using default governor
 - rewind enabled
 - core color correction
@@ -10,6 +10,8 @@
 
 ### hypothesis
 wondering if I can transfer cores from other CFWs, or if the issue exists with all cores, it may be a RA issue, possibly fixable with RA settings. current theory is the fake bios or pipewire audio driver might be causing the issues. those are the current differences between pixie and banana
+
+### results
 
 - opt 1 = rocknix 1.20 alsathread, no bios
 - opt 2 = knulli 1.19 alsathread, no bios
