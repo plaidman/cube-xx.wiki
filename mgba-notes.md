@@ -13,7 +13,7 @@ wondering if I can transfer cores from other CFWs, or if the issue exists with a
 
 ### results
 
-- opt 1 = rocknix 1.20 alsathread, no bios
+- opt 1 = rocknix 1.20 alsathread, no bios, vsync on, audio sync on, threaded video on
 - opt 2 = knulli 1.19 alsathread, no bios
 - opt 3 = banana 1.19 alsathread, no bios
 - opt 4 = pixie 1.20 pw/fake bios (defaults)
@@ -22,7 +22,7 @@ wondering if I can transfer cores from other CFWs, or if the issue exists with a
 - opt 7 = pixie 1.20 alsathread/fake bios
 - opt 8 = pixie 1.20 alsathread/real bios
 - opt 9 = pixie 1.20 alsathread/no bios
-- ✅ = gbg runs full speed with room for fastforward, and zelda doesn't freeze
+- ✅ = gbg runs full speed with room for fast forward, and zelda doesn't freeze
 
 |core   |version|opt 1|opt 2|opt 3|opt 4|opt 5|opt 6|opt 7|opt 8|opt 9|
 |-------|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
