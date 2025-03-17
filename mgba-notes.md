@@ -12,7 +12,7 @@ testing goodboy galaxy to see if speed issues exist. also testing minish cap to 
 
 |core   |version|opt 1|opt 2|opt 3|opt 4|opt 5|opt 6|opt 7|opt 8|opt 9|
 |-------|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|knulli |0.11.0 |     |ok/ok|     |     |     |     |     |     |     |
-|pixie  |       |     |     |     |     |     |     |     |     |     |
-|banana |       |     |     |     |     |     |     |     |     |     |
 |rocknix|7813bca|ok/ok|     |     |     |     |     |     |     |     |
+|knulli |0.11.0 |     |ok/ok|     |     |     |     |     |     |     |
+|banana |       |     |     |     |     |     |     |     |     |     |
+|pixie  |       |     |     |     |     |     |     |     |     |     |
