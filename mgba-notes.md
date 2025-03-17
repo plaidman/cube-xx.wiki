@@ -22,9 +22,9 @@ rocknix: cores can go in /tmp/cores
 - opt 1 = rocknix 1.20 alsathread, no bios
 - opt 2 = knulli 1.19 alsathread, no bios
 - opt 3 = banana 1.19 alsathread, no bios
-- opt 4 = pixie 1.20 pw/fake bios (defaults)
-- opt 5 = pixie 1.20 pw/real bios
-- opt 6 = pixie 1.20 pw/no bios
+- opt 4 = pixie 1.20 pipewire/fake bios (defaults)
+- opt 5 = pixie 1.20 pipewire/real bios
+- opt 6 = pixie 1.20 pipewire/no bios
 - opt 7 = pixie 1.20 alsathread/fake bios
 - opt 8 = pixie 1.20 alsathread/real bios
 - opt 9 = pixie 1.20 alsathread/no bios
