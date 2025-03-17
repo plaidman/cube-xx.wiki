@@ -1,4 +1,4 @@
-testing goodboy galaxy to see if speed issues exist. using default settings with rewind enabled, core color correction and handheld grid shader. also testing minish cap to see if the main menu gets stuck. wondering if I can transfer cores from other CFWs, or if the issue exists with all cores, it may be a RA issue, possibly fixable with RA settings
+testing goodboy galaxy to see if speed issues exist. also testing minish cap to see if the main menu gets stuck. using default governor, default ra settings with rewind enabled, core color correction, and handheld grid shader. wondering if I can transfer cores from other CFWs, or if the issue exists with all cores, it may be a RA issue, possibly fixable with RA settings.
 
 - opt 1 = rocknix 1.20 alsathread, no bios
 - opt 2 = knulli 1.19 alsathread, no bios
