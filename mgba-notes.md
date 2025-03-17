@@ -22,11 +22,11 @@ wondering if I can transfer cores from other CFWs, or if the issue exists with a
 - opt 7 = pixie 1.20 alsathread/fake bios
 - opt 8 = pixie 1.20 alsathread/real bios
 - opt 9 = pixie 1.20 alsathread/no bios
-- ✅ = gbg runs full speed with room for fast forward, and zelda doesn't freeze
+- ✅ = zelda doesn't freeze
 
 |core   |version|opt 1|opt 2|opt 3|opt 4|opt 5|opt 6|opt 7|opt 8|opt 9|
 |-------|-------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|rocknix|7813bca|✅|     |     |     |     |     |     |     |     |
+|rocknix|7813bca|200/✅|     |     |     |     |     |     |     |     |
 |knulli |0.11.0 |     |     |     |     |     |     |     |     |     |
 |banana |       |     |     |     |     |     |     |     |     |     |
 |pixie  |       |     |     |     |     |     |     |     |     |     |
