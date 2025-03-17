@@ -13,7 +13,7 @@
     - rgb controller: turn off controller leds
 - tasks
     - remove dot files
-- edit hotkeys
+- edit hotkeys for power off and reset
     - /opt/muos/device/<type or current>/control/hotkey.json
 
 ## Themes
@@ -33,3 +33,5 @@
 - [picodrive 32x lag](https://discord.com/channels/1152022492001603615/1320169812294504458/1320224433247486024)
 - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
 - [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
+- mgba running slow and minish cap menu issue
+    - remove the gba_bios.bin file (or use the real bios)
