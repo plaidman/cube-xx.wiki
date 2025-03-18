@@ -12,4 +12,3 @@ I switched out the `core.so` file and changed nothing else in retroarch between 
 
 ### next questions
 - is there a difference in retroarch log output?
-- is there a difference in the core compilation flags?
