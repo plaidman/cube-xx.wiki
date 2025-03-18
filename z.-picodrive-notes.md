@@ -8,7 +8,9 @@
 |rocknix|2.02 bb4b7bc|dec 31st|fast|
 |pixie|2.02 22122d3d|feb 12th|slow|
 
-I switched out the `core.so` file and changed nothing else in retroarch between the core versions. On-screen fps meter shows 48fps in the banana and pixie versions, and 60 fps in all other versions, including Duncan's fix for banana. Did Duncan use different compilation flags for his version or was this pulled from muos beans? If so, did Beans use different compilation flags? [Rocknix](https://github.com/ROCKNIX/distribution/tree/dev/packages/emulators/libretro/picodrive-lr) doesn't appear to be using any kind of weird flags or patches for their compilation. Off chance this is a case of multiple different regressions in code, but that's a stretch.
+I switched out the `core.so` file and changed nothing else in retroarch between the core versions. On-screen fps meter shows 48fps in the Banana and Pixie versions, and 60 fps in all other versions, including Duncan's fix for banana. [Rocknix](https://github.com/ROCKNIX/distribution/tree/dev/packages/emulators/libretro/picodrive-lr) doesn't appear to be using any kind of weird flags or patches for their compilation. Off chance this is a case of multiple different regressions in code, but that's a stretch.
 
 ### next questions
 - is there a difference in retroarch log output?
+- did Duncan use different compilation flags for his version or was this pulled from muos beans?
+- did Beans use different compilation flags?
