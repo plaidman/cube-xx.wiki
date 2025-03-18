@@ -10,6 +10,9 @@ step 1: test different cores from different CFWs
 
 seems like a core compilation issue since rocknix was built after banana bugfix. unless there was a regression in the code
 
-step 2: is there a difference in retroarch log output?
+next steps:
+start a thread and link known information including the two fixed cores, ask duncanyoyo if he built the original fix core, and if so did he include any patches or special compilation flags
 
-step 3: is there a difference in the core compilation flags?
+next questions
+- is there a difference in retroarch log output?
+- is there a difference in the core compilation flags?
