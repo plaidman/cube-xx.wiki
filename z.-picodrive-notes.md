@@ -10,7 +10,5 @@
 
 I switched out the `core.so` file and changed nothing else in retroarch between the core versions. On-screen fps meter shows 48fps in the Banana and Pixie versions, and 60 fps in all other versions, including Duncan's fix for banana. [Rocknix](https://github.com/ROCKNIX/distribution/tree/dev/packages/emulators/libretro/picodrive-lr) doesn't appear to be using any kind of weird flags or patches for their compilation. Off chance this is a case of multiple different regressions in code, but that's a stretch.
 
-### next questions
-- is there a difference in retroarch log output?
-- did Duncan use different compilation flags for his version or was this pulled from muos beans?
-- did Beans use different compilation flags?
+### check out the log files
+The rocknix log file includes a line in the output that matches [this line in picodrive code](https://github.com/libretro/picodrive/blob/6123398dfe16ada8048f5ee5255e1a9e726edbf5/cpu/drc/cmn.c#L31). Elsewhere in that file, dynarec is mentioned. From this I took a look at the different core options, and I found in the performance option, there is an entry for dynamic recompiler. This option doesn't exist in the banana nor pixie versions but it does exist in all three other cores. There should be a compilation option somewhere to include dynamic recompiler.
