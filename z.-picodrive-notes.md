@@ -12,3 +12,6 @@ I switched out the `core.so` file and changed nothing else in retroarch between 
 
 ### check out the log files
 The rocknix log file includes a line in the output that matches [this line in picodrive code](https://github.com/libretro/picodrive/blob/6123398dfe16ada8048f5ee5255e1a9e726edbf5/cpu/drc/cmn.c#L31). Elsewhere in that file, dynarec is mentioned. From this I took a look at the different core options, and I found in the performance option, there is an entry for dynamic recompiler. This option doesn't exist in the banana nor pixie versions but it does exist in all three other cores. There should be a compilation option somewhere to include dynamic recompiler.
+
+### next questions
+- what is the missing compile flag for dynarec?
