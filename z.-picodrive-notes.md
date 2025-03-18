@@ -1,4 +1,4 @@
-step 1: test different cores from different CFWs
+### test different cores from different CFWs
 
 |core|version|date|speed|
 |----|-------|----|-----|
