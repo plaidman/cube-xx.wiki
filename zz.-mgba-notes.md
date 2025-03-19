@@ -1,5 +1,5 @@
 ### known facts
-- pixie mgba with default settings has stuttering and accuracy problems
+- pixie mgba with default settings has stuttering and [accuracy problems](https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877)
     - pixie uses pipewire and has open-source bios by default
 - rocknix and knulli run mgba without issues
     - both use alsathread and no bios.
@@ -9,7 +9,7 @@
 
 ### test candidates
 - testing goodboy galaxy to see if speed issues exist. test normal gameplay and the amount of fast forward I can achieve.
-- testing minish cap to see if the [main menu gets stuck](https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877).
+- testing minish cap to see if the main menu gets stuck.
 
 ### test conditions
 - threaded video off
