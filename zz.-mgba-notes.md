@@ -1,7 +1,15 @@
+### known facts
+- pixie mgba with default settings has stuttering and accuracy problems
+    - pixie uses pipewire and has open-source bios by default
+- rocknix and knulli run mgba without issues
+    - both use alsathread and no bios.
+- banana runs mgba without issues
+    - it uses alsathread and no bios
+- using the core from banana in pixie still has issues
+
 ### test candidates
 - testing goodboy galaxy to see if speed issues exist. test normal gameplay and the amount of fast forward I can achieve.
-- testing minish cap to see if the main menu gets stuck.
-    - https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877
+- testing minish cap to see if the [main menu gets stuck](https://discord.com/channels/1152022492001603615/1343201301760180336/1343205510572281877).
 
 ### test conditions
 - threaded video off
@@ -12,14 +20,6 @@
 - vsync on
 - audio sync on
 
-### known facts
-- rocknix and knulli run their cores at full speed and with accuracy
-    - both use alsathread and no bios.
-- banana runs the default core at full speed and with accuracy.
-    - it uses alsathread and no bios
-- pixie uses pipewire and has open-source bios by default
-- using the core from banana in pixie is inaccurate and slow
-
 ### hypothesis
 - will modifying the bios make things run better in pixie?
 - will modifying the audio driver make things run better in pixie?
@@ -27,10 +27,10 @@
 
 ### results
 
-- opt 1 = pipewire/fake bios (defaults)
+- opt 1 = pipewire/normmatt bios (defaults)
 - opt 2 = pipewire/real bios
 - opt 3 = pipewire/no bios
-- opt 4 = alsathread/fake bios
+- opt 4 = alsathread/normmatt bios
 - opt 5 = alsathread/real bios
 - opt 6 = alsathread/no bios
 - first number is gbg fast forward speed
@@ -45,3 +45,5 @@
 
 ### conclusion
 - normmatt open source bios appears to be causing these issues. removing it or using the real bios makes everything run great.
+- changing the audio driver appears to have no effect
+- no need to test other cores in pixie. it's not a compilation issue
