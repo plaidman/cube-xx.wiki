@@ -6,23 +6,23 @@
     - https://steamcommunity.com/sharedfiles/filedetails/?id=2918239106
 - themes
 - portmaster apps
-    - mohaa (discord)
-    - monolith (gog)
-    - minecraft games (on the app)
-    - caiden's quest (on the app)
+    - caiden's quest (app, r2r)
+    - dark sheep (app, files)
+    - firework (app, files)
+    - grizzland (app, files)
+    - minecraft games
+    - monolith (app, files)
+    - must have been the wind (app, r2r)
+    - sokobos (app, files)
+    - super amazing wagon adventure (app, files)
+    - super glitter rush (app, files)
+    - blood x thirsty (discord, ?)
+    - cursed gem (discord, ?)
+    - death road to canada (discord, files)
+    - mohaa (discord, files)
+    - please don't touch anything (discord, ?)
     - scrcpy (discord)
-    - grizzland (discord)
     - surge protector classic (discord)
-    - blood x thirsty (discord)
-    - must have been the wind
-    - please don't touch anything
-    - firework
-    - super amazing wagon adventure
-    - sokobos
-    - dark sheep
-    - super glitter rush
-    - cursed gem (discord)
-    - death road to canada
 - add games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
