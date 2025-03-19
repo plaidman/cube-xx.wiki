@@ -1,6 +1,10 @@
+- download font for ozone
+    - pr to mustard
 - add games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
 - portmaster apps
     - mohaa (discord)
     - monolith (gog)
@@ -19,7 +23,7 @@
     - super glitter rush
     - cursed gem (discord)
     - death road to canada
-- fix portmaster
+- fix portmaster games
     - two die
     - blood
     - monolith
@@ -31,9 +35,6 @@
     - round to the nearest 10 mins
     - fix the icon
     - brightness
-- new roms
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
 - muos app
     - screensaver/attract app with images and video files
     - updated external flycast
