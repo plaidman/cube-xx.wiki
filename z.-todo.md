@@ -1,5 +1,6 @@
 - download font for ozone
-    - pr to mustard
+    - pr default ozone font to mustard
+    - create an archive with other fonts for funsies
     - https://steamcommunity.com/sharedfiles/filedetails/?id=2918239106
 - themes
 - portmaster apps
