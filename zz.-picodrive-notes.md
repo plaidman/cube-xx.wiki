@@ -14,4 +14,7 @@ I switched out the `core.so` file and changed nothing else in retroarch between 
 The rocknix log file includes a line in the output that matches [this line in picodrive code](https://github.com/libretro/picodrive/blob/6123398dfe16ada8048f5ee5255e1a9e726edbf5/cpu/drc/cmn.c#L31). Elsewhere in that file, dynarec is mentioned. From this I took a look at the different core options, and I found in the performance option, there is an entry for dynamic recompiler. This option doesn't exist in the banana nor pixie versions but it does exist in all three other cores. There should be a compilation option somewhere to include dynamic recompiler.
 
 ### missing compile flag for dynarec
-It looks like [this line](https://github.com/irixxxx/picodrive/blob/master/Makefile#L107-L109) is what enables dynarec support for SH2. An ARCH variable should be populated by the [libretro makefile](https://github.com/irixxxx/picodrive/blob/master/Makefile.libretro#L72-L78) if a platform is set, but I think the [core repo](https://github.com/MustardOS/core/blob/main/core.json#L1179-L1189) doesn't define one, thus compilation is falling back on some other ARCH, and not compiling with SH2 dynarec. 
+It looks like [this line](https://github.com/irixxxx/picodrive/blob/master/Makefile#L107-L109) is what enables dynarec support for SH2. An ARCH variable should be populated by the [libretro makefile](https://github.com/irixxxx/picodrive/blob/master/Makefile.libretro#L72-L78) if a platform is set, but I think the [core repo](https://github.com/MustardOS/core/blob/main/core.json#L1179-L1189) doesn't define one, thus compilation is falling back on some other ARCH, and not compiling with SH2 dynarec.
+
+### conclusion
+Antikk compiled with the platform option set. Test was successful!
