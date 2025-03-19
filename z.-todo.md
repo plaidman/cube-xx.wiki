@@ -1,3 +1,5 @@
+- test metroid fusion in mgba
+- follow up on governor on sleep restore and in favorites
 - download font for ozone
     - pr default ozone font to mustard
     - create an archive with other fonts for funsies
