@@ -34,3 +34,11 @@
 - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
 - [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
 - [mgba running slow and minish cap menu issue](https://discord.com/channels/1152022492001603615/1351044704006963200/1351323689563455651)
+- slowmotion doesn't work
+    - choose alsathread driver
+    - reduce slowmo speed to 3x
+    - increase audio latency
+- governor settings
+    - don't apply when starting from history
+    - don't apply when resuming from sleep
+    - no known fix yet
