@@ -34,6 +34,7 @@
 - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
 - [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
 - [mgba running slow and minish cap menu issue](https://discord.com/channels/1152022492001603615/1351044704006963200/1351323689563455651)
+    - fix: delete or replace gba bios file
 - slowmotion doesn't work
     - fix: choose alsathread driver OR
     - fix: reduce slowmo speed to 3x OR
