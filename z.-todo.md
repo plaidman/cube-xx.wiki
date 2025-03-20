@@ -1,11 +1,8 @@
 - test metroid fusion in mgba
 - test sameboy
 - follow up on governor on sleep restore and in favorites
-- download font for ozone
-    - pr default ozone font to mustard
-    - create an archive with other fonts for funsies
-    - https://steamcommunity.com/sharedfiles/filedetails/?id=2918239106
 - themes
+- muos apps
 - portmaster apps
     - caiden's quest (app, r2r)
     - dark sheep (app, steam)
