@@ -14,10 +14,6 @@
 - tasks
     - remove dot files
 
-## other notes
-- edit hotkeys for power off and reset?
-    - /opt/muos/device/(device or current)/control/hotkey.json
-
 ## Themes
 - todo
 
@@ -45,3 +41,7 @@
     - starting from history
     - resuming from sleep
     - no known fix yet
+
+## Interesting Files
+- edit hotkeys for power off and reset?
+    - /opt/muos/device/(device or current)/control/hotkey.json
