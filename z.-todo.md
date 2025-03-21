@@ -4,21 +4,21 @@
 - themes
 - muos apps
 - portmaster apps
-    - caiden's quest (app, r2r)
-    - dark sheep (app, steam)
-    - firework (app, steam)
-    - grizzland (app, steam)
-    - minecraft games
-    - monolith (app, gog)
-    - must have been the wind (app, r2r)
-    - sokobos (app, steam)
-    - super amazing wagon adventure (app, steam)
+    - caiden's quest (app, r2r) meh
+    - dark sheep (app, steam) works
+    - firework (app, steam) fun
+    - grizzland (app, steam) fun
+    - must have been the wind (app, r2r) works
+    - please don't touch anything (discord, ?) hard to read, stretched
+    - sokobos (app, steam) runs
+    - super amazing wagon adventure (app, steam) awesome
     - super glitter rush (app, steam)
+    - death road to canada (discord, files)
     - blood x thirsty (discord, steam)
     - cursed gem (discord, ?)
-    - death road to canada (discord, files)
-    - please don't touch anything (discord, ?)
     - scrcpy (discord)
+    - minecraft games
+    - monolith (app, gog)
 - add games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
