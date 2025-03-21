@@ -13,7 +13,9 @@
     - rgb controller: turn off controller leds
 - tasks
     - remove dot files
-- edit hotkeys for power off and reset
+
+## other notes
+- edit hotkeys for power off and reset?
     - /opt/muos/device/(device or current)/control/hotkey.json
 
 ## Themes
