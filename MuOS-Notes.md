@@ -36,7 +36,7 @@
 - slowmotion doesn't work
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
-    - fix: increase audio latency
+    - fix: increase audio latency to  64 < x <= 80
 - governor settings don't apply correctly
     - starting from history
     - resuming from sleep
