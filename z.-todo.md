@@ -1,3 +1,4 @@
+- install update
 - follow up on governor on sleep restore and in favorites
 - themes
 - muos apps
