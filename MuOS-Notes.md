@@ -28,7 +28,7 @@
 - [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
 ## Pixie Fixes
-- [gb and gbc default overlay settings are weird](https://discord.com/channels/1152022492001603615/1180080911434399744/1353034181265064059)
+- [gb and gbc default overlay settings are weird](https://discord.com/channels/1152022492001603615/1353059675905589428)
     - video settings -> scaling: aspect ratio: core provided
     - video settings -> scaling: anchor bias Y: 0.00
     - update and PR this file: https://github.com/MustardOS/internal/blob/main/device/rgcubexx-h/control/ra-config/Gambatte.cfg
