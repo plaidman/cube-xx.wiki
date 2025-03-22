@@ -28,11 +28,11 @@
 - [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
 ## Pixie Fixes
-- slowmotion doesn't work
+- [slowmotion doesn't work](https://discord.com/channels/1152022492001603615/1352341863323144198)
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
     - fix: increase audio latency to >= 80
-- wifi ip address doesn't update correctly when connecting to a different profile
+- [wifi ip address doesn't update correctly when connecting to a different profile](https://discord.com/channels/1152022492001603615/1353015506751328328)
     - previous ip address shows
     - restarting the device shows the correct address
     - you can connect to the DHCP-given address if you know it by heart
