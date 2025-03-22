@@ -41,6 +41,10 @@
     - starting from history
     - resuming from sleep
     - no known fix yet
+- wifi ip address doesn't update correctly when connecting to a different profile
+    - previous ip address shows
+    - restarting the device shows the correct address
+    - you can connect to the DHCP-given address if you know it by heart
 
 ## Interesting Files
 - edit hotkeys for power off and reset?
