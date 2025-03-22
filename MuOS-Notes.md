@@ -31,12 +31,7 @@
 - slowmotion doesn't work
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
-    - fix: increase audio latency to  64 < x <= 80
-- governor settings don't apply correctly
-    - `cat /sys/devices/system/cpu/cpufreq/policy0/scaling_governor` while running a game to see what profile is applied
-    - starting from history
-    - resuming from sleep
-    - no known fix yet
+    - fix: increase audio latency to >= 80
 - wifi ip address doesn't update correctly when connecting to a different profile
     - previous ip address shows
     - restarting the device shows the correct address
