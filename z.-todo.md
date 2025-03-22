@@ -4,18 +4,17 @@
 - themes
 - muos apps
 - portmaster apps
-    - caiden's quest (app, r2r) meh
-    - dark sheep (app, steam) works
-    - firework (app, steam) fun
-    - grizzland (app, steam) fun
-    - must have been the wind (app, r2r) works
-    - please don't touch anything (discord, ?) hard to read, stretched
-    - sokobos (app, steam) runs
-    - super amazing wagon adventure (app, steam) awesome
-    - super glitter rush (app, steam)
-    - death road to canada (discord, files)
-    - blood x thirsty (discord, steam)
-    - cursed gem (discord, ?)
+    - blood x thirsty (discord, r2r) 16:9 easy to play
+    - cursed gem (discord, r2r) 16:9 hard to read but fun to play
+    - dark sheep (app, steam) 16:9 hard to read but fun to play
+    - death road to canada (discord, files) 1:1 banger
+    - firework (app, steam) 1:1 a little hard to see but fun to play
+    - grizzland (app, steam) 4:3 fun
+    - must have been the wind (app, r2r) 1:1 works
+    - please don't touch anything (discord, ?) 1:1 hard to read, stretched
+    - sokobos (app, steam) 16:9 hard to read but fun 
+    - super amazing wagon adventure (app, steam) 16:9, easy to read and awesome
+    - super glitter rush (app, steam) tate mode, fun game
     - scrcpy (discord)
     - minecraft games
     - monolith (app, gog)
