@@ -39,7 +39,7 @@
 - [wifi ip address doesn't update correctly when connecting to a different profile](https://discord.com/channels/1152022492001603615/1353015506751328328)
     - previous ip address shows
     - restarting the device shows the correct address
-    - you can connect to the DHCP-given address if you know it by heart
+    - you can connect to the DHCP-given address if you know it offhand
 - fixed in the latest version
     - [picodrive 32x full speed](https://discord.com/channels/1152022492001603615/1320169812294504458/1351867381957394432)
     - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
