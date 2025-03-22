@@ -33,6 +33,7 @@
     - fix: reduce slowmo speed to 3x OR
     - fix: increase audio latency to  64 < x <= 80
 - governor settings don't apply correctly
+    - `cat /sys/devices/system/cpu/cpufreq/policy0/scaling_governor` while running a game to see what profile is applied
     - starting from history
     - resuming from sleep
     - no known fix yet
