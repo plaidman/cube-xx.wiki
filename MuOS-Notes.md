@@ -28,6 +28,9 @@
 - [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
 ## Pixie Fixes
+- gb and gbc default overlay settings are weird
+    - video settings -> scaling: aspect ratio: core provided
+    - video settings -> scaling: anchor bias Y: 0.00
 - [slowmotion doesn't work](https://discord.com/channels/1152022492001603615/1352341863323144198)
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
