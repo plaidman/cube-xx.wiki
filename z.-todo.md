@@ -1,5 +1,3 @@
-- test metroid fusion in mgba
-- test sameboy
 - follow up on governor on sleep restore and in favorites
 - themes
 - muos apps
