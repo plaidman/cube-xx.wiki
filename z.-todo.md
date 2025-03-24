@@ -16,8 +16,7 @@
     - two die
     - blood
     - monolith
-    - sokobos
-    - dark sheep
+    - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
