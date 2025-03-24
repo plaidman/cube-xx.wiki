@@ -1,6 +1,7 @@
 ## Retroarch Settings
 - user interface
     - menu (at the bottom): ozone or rgui
+        - save settings and restart retroarch
     - ozone appearance
         - collapse the sidebar: on
         - color theme: gruvbox dark
@@ -21,6 +22,9 @@
         - threaded: on where necessary
     - scaling
         - aspect ratio: core provided
+- audio
+    - output
+        - driver: alsathread
 - input
     - retropad binds
         - analog to digital type: left analog
@@ -30,8 +34,8 @@
         - menu (toggle): X
         - quit: start
         - show fps: Y
-        - fast forward (toggle): right stick right
-        - slow motion (toggle): right stick down
+        - fast forward (toggle): R1
+        - slow motion (toggle): L1
         - rewind: right stick left
         - save state: R2 (right write)
         - load state: L2 (left load)
