@@ -1,22 +1,17 @@
-- install update
-- follow up on governor on sleep restore and in favorites
-- themes
-- muos apps
-- portmaster apps
-    - scrcpy (discord)
+- muos themes & apps
+- portmaster games
+    - scrcpy
     - minecraft games
-    - monolith (app, gog)
-- add games
+    - two die
+    - blood
+    - monolith
+    - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
+- console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
     - project neon (neo geo)
     - vengeance hunters (neo geo)
-- fix portmaster games
-    - two die
-    - blood
-    - monolith
-    - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
