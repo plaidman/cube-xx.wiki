@@ -28,7 +28,7 @@
 - [day/night mode](https://github.com/plaidman/cube-xx/raw/refs/heads/main/day-night/DayNightMode.zip)
 
 ## Pixie Fixes
-- [gb and gbc default overlay settings are weird](https://discord.com/channels/1152022492001603615/1353059675905589428)
+- [gb(c) and ngp(c) default overlay settings are weird](https://discord.com/channels/1152022492001603615/1353059675905589428)
     - gbc: video settings -> scaling
         - aspect ratio: core provided
         - anchor bias Y: 0.00
