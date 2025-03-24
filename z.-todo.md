@@ -1,5 +1,6 @@
 - muos themes & apps
 - portmaster games
+    - f1 spirit (r2r)
     - scrcpy
     - minecraft games
     - two die
