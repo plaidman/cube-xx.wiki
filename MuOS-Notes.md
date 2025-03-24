@@ -33,6 +33,7 @@
         - aspect ratio: core provided
         - anchor bias Y: 0.00
     - ngpc: quick menu -> overlay: disabled
+    - both: save core override afterward
 - [slowmotion doesn't work](https://discord.com/channels/1152022492001603615/1352341863323144198)
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
