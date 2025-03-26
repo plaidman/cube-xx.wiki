@@ -1,4 +1,7 @@
 - muos themes & apps
+- test boot update
+- update dosbox config
+    - https://discord.com/channels/1152022492001603615/1354245262880804885/1354255680395284652
 - portmaster games
     - arx fatalis
     - gunbo
