@@ -1,7 +1,8 @@
 - muos themes & apps
 - test boot update
-- update dosbox config
+- PR update dosbox config
     - https://discord.com/channels/1152022492001603615/1354245262880804885/1354255680395284652
+- PR update menu button description storage settings to show what path is for each setting.
 - portmaster games
     - arx fatalis
     - gunbo
