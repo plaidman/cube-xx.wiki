@@ -6,9 +6,9 @@
     - f1 spirit (r2r)
     - scrcpy
     - minecraft games
-    - two die
-    - blood
-    - monolith
+    - two die (fix)
+    - blood (fix)
+    - monolith (fix)
     - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
