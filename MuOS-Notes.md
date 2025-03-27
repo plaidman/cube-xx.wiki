@@ -61,5 +61,6 @@
 - edit hotkeys
     - can change power off and reset
     - can add new hotkeys for day/night mode
+    - can remove hotkeys for joycon leds
     - /opt/muos/device/(device or current)/control/hotkey.json
     - /opt/muos/script/mux/hotkey.sh
