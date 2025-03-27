@@ -15,7 +15,7 @@
 - tasks
     - remove dot files
 
-## Migrate to SD2 notes
+## Migrate to SD2
 - todo
 
 ## Awesome Themes
