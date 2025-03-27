@@ -4,9 +4,8 @@
     - https://discord.com/channels/1152022492001603615/1354245262880804885/1354255680395284652
 - PR update menu button description storage settings to show what path is for each setting.
 - portmaster games
+    - remove released ports from ports folder
     - arx fatalis
-    - gunbo
-    - pixel dungeon
     - f1 spirit (r2r)
     - scrcpy
     - minecraft games
@@ -20,6 +19,7 @@
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
     - project neon (neo geo)
     - vengeance hunters (neo geo)
+    - glory hunters
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
