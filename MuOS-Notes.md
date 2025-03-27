@@ -18,6 +18,9 @@
 ## Themes
 - todo
 
+## Migrate to SD2 notes
+- todo
+
 ## Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
     - [folder boxart source](https://github.com/lehcimcramtrebor/es-theme-HEXA-HANDHELD) (hexa theme by lehcimcramtrebor)
@@ -51,5 +54,8 @@
     - [governor settings don't apply correctly](https://discord.com/channels/1152022492001603615/1350524248363499520)
 
 ## Interesting Files
-- edit hotkeys for power off and reset?
+- edit hotkeys
+    - can change power off and reset
+    - can add new hotkeys for day/night mode
     - /opt/muos/device/(device or current)/control/hotkey.json
+    - /opt/muos/script/mux/hotkey.sh
