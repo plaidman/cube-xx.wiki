@@ -9,6 +9,7 @@
     - dreamcast -> flycast
     - arcade -> fbneo
     - pico8 -> external
+    - gba -> performance governor
 - apps
     - rgb controller: turn off controller leds
 - tasks
