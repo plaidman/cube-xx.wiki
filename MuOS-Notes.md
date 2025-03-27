@@ -15,13 +15,13 @@
 - tasks
     - remove dot files
 
-## Themes
+## Awesome Themes
 - todo
 
 ## Migrate to SD2 notes
 - todo
 
-## Apps
+## Awesome Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
     - [folder boxart source](https://github.com/lehcimcramtrebor/es-theme-HEXA-HANDHELD) (hexa theme by lehcimcramtrebor)
     - [folder screenshot source](https://github.com/lipebello/es-theme-retrorama-ce) (retrorama theme by lipebello)
