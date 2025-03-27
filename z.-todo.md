@@ -19,7 +19,8 @@
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
     - project neon (neo geo)
     - vengeance hunters (neo geo)
-    - glory hunters
+    - glory hunters (gb)
+    - sonic delta (genesis)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
