@@ -22,7 +22,6 @@
     - project neon (neo geo)
     - vengeance hunters (neo geo)
     - glory hunters (gb)
-    - sonic delta (genesis)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
