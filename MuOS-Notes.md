@@ -15,10 +15,10 @@
 - tasks
     - remove dot files
 
-## Awesome Themes
+## Migrate to SD2 notes
 - todo
 
-## Migrate to SD2 notes
+## Awesome Themes
 - todo
 
 ## Awesome Apps
@@ -47,7 +47,7 @@
     - restarting the device shows the correct address
     - you can connect to the DHCP-given address if you know it offhand
 - gba runs choppy
-    - make sure your bios file matches md5 a860e8c0b6d573d191e4ec7db1b1e4f6
+    - make sure your bios file matches md5 a860e8c0b6d573d191e4ec7db1b1e4f6. if not, delete it
     - change cpu governor to performance OR
     - use gpsp core
 - fixed in the latest version
