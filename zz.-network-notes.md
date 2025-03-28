@@ -8,7 +8,7 @@
 - resume on reboot on
 - waiting 30+ seconds for network
 
-### testing flashed version
+### testing flashed 7c4e6a8
 - wifi connect on reboot 10/10
 - resume from game, network wait off 3/3
 - resume from game, network wait on 10/10
