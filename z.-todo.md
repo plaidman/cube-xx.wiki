@@ -15,6 +15,7 @@
     - blood (fix)
     - monolith (fix)
     - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
+    - mario 64 fullscreen
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
