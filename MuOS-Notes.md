@@ -1,10 +1,13 @@
 ## Settings
 - general settings
-    - background music: global
     - device startup: resume
-- interface options
+- customization
+    - background music: global
     - content box art: fullscreen front
     - art alignment: middle right
+- interface options
+    - network: enabled
+    - content name: remove []()
 - change default cores
     - dreamcast -> flycast
     - arcade -> fbneo
