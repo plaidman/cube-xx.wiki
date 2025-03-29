@@ -3,15 +3,17 @@
 - test gpsp core for gba
     - any missing features or core options?
 - portmaster games
-    - remove released ports from ports folder
     - f1 spirit (r2r)
+    - [death road to canada](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474)
+    - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
+    - [mario 64 fullscreen](https://discord.com/channels/1152022492001603615/1296253679401177180/1354488087480369284)
+    - orthodon (discord)
+    - diceheck (discord)
     - scrcpy
     - minecraft games
     - two die (fix)
     - blood (fix)
     - monolith (fix)
-    - [balatro](https://www.reddit.com/r/SBCGaming/comments/1e75wva/how_to_better_scale_balatro_to_640x480_displays/?show=original)
-    - [mario 64 fullscreen](https://discord.com/channels/1152022492001603615/1296253679401177180/1354488087480369284)
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
