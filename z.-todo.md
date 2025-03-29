@@ -1,5 +1,5 @@
 - muos themes & apps
-- test boot update
+    - update advance theme
 - test gpsp core for gba
     - any missing features or core options?
 - portmaster games
