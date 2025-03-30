@@ -1,7 +1,5 @@
 - muos themes & apps
     - update advance theme
-- test gpsp core for gba
-    - any missing features or core options?
 - investigate stella crackling sound
     - scrcpy
     - minecraft games
