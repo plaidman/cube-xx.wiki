@@ -2,19 +2,7 @@
 [port testing spreadsheet](https://docs.google.com/spreadsheets/d/1pGV1kEK63fzKit5SvMO25HkaVVO2JYJVZXYtZ518Am4)
 
 ## Balatro
-1) unzip balatro.exe
-2) main.lua:81
-    - `G.FPS_CAP = 40 -- G.FPS_CAP or 500`
-3) globals.lua:217
-    - `self.TILESIZE = 70 -- 20`
-    - `self.TILESCALE = 5.65 -- 3.65`
-    - `self.CARD_W = 2.7*35/41 -- 2.4*35/41`
-    - `self.CARD_H = 2.7*47/41 -- 2.4*47/41`
-    - `self.COLLISION_BUFFER = 0.03 -- 0.05`
-4) game.lua:968 `self.FONTS = {}`
-    - change all `FONTSCALE = 0.1` to `FONTSCALE = 0.17`
-    - change all `FONTSCALE = 0.12` to `FONTSCALE = 0.18`
-5) zip everything back up and rename Balatro.exe
+update Balatro.sh lines 66 and 67, change the source values with `.*`. This change is [PR'd here](https://github.com/PortsMaster/PortMaster-New/pull/1458/files).
 
 ## Death Road to Canada
 replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` with [this file](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474) to help with the final level lagging.
