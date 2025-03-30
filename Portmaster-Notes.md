@@ -20,7 +20,7 @@
 replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` with [this file](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474) to help with the final level lagging.
 
 ## Render96 ex
-for 1:1 aspect ratio, change hacksdl.720x720.conf, change SIZE_H = 540 to 720
+for 1:1 aspect ratio, change hacksdl.720x720.conf, change `SIZE_H = 540` to `720`. This reduces FOV a little bit, but removes the janky black bar at the top of the screen.
 
 ## Ship of Harkinian 2
 in 2ship2harkinian.json, in gSettings block add the following:
