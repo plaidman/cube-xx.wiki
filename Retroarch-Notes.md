@@ -22,9 +22,6 @@
         - threaded: on where necessary
     - scaling
         - aspect ratio: core provided
-- audio
-    - output
-        - driver: alsathread
 - input
     - retropad binds
         - analog to digital type: left analog
