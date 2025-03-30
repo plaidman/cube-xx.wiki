@@ -1,11 +1,6 @@
 - muos themes & apps
     - update advance theme
 - investigate stella crackling sound
-    - scrcpy
-    - minecraft games
-    - two die (fix)
-    - blood (fix)
-    - monolith (fix)
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
@@ -13,6 +8,12 @@
     - project neon (neo geo)
     - vengeance hunters (neo geo)
     - glory hunters (gb)
+- portmaster games
+    - scrcpy
+    - minecraft games
+    - two die (fix)
+    - blood (fix)
+    - monolith (fix)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
