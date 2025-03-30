@@ -2,6 +2,7 @@
     - update advance theme
 - test gpsp core for gba
     - any missing features or core options?
+- investigate stella crackling sound
 - portmaster games
     - f1 spirit (r2r)
     - [death road to canada](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474)
