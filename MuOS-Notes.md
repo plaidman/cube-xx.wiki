@@ -12,7 +12,7 @@
     - dreamcast -> flycast
     - arcade -> fbneo
     - pico8 -> external
-    - gba -> performance governor
+    - gba -> performance governor (this is default in test)
 - apps
     - rgb controller: turn off controller leds
 - tasks
@@ -41,6 +41,7 @@
         - anchor bias Y: 0.00
     - ngpc: quick menu -> overlay: disabled
     - both: save core override afterward
+    - this is fixed in test
 - [slowmotion doesn't work](https://discord.com/channels/1152022492001603615/1352341863323144198)
     - fix: choose alsathread audio driver OR
     - fix: reduce slowmo speed to 3x OR
@@ -53,12 +54,14 @@
     - make sure your bios file matches md5 a860e8c0b6d573d191e4ec7db1b1e4f6. if not, delete it
     - change cpu governor to performance OR
     - use gpsp core
+    - performance governor is set by default in test
+- [governor settings don't apply correctly](https://discord.com/channels/1152022492001603615/1350524248363499520)
+    - may be fixed in test
 - fixed in the latest version
     - [picodrive 32x full speed](https://discord.com/channels/1152022492001603615/1320169812294504458/1351867381957394432)
     - [advance boxart configuration](https://discord.com/channels/1152022492001603615/1350327649414676520/1350461599181308065)
     - [search results disappearing](https://discord.com/channels/1152022492001603615/1350539423737184438/1350572119972511795)
     - [mgba running slow and minish cap menu issue](https://discord.com/channels/1152022492001603615/1351044704006963200/1351323689563455651)
-    - [governor settings don't apply correctly](https://discord.com/channels/1152022492001603615/1350524248363499520)
 
 ## Interesting Files
 - edit hotkeys
