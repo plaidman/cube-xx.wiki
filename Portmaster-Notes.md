@@ -4,7 +4,7 @@
 ## Balatro
 1) unzip balatro.exe
 2) main.lua:81
-    - G.FPS_CAP = 40 -- G.FPS_CAP or 500
+    - `G.FPS_CAP = 40 -- G.FPS_CAP or 500`
 3) globals.lua:217
     - `self.TILESIZE = 70 -- 20`
     - `self.TILESCALE = 5.65 -- 3.65`
