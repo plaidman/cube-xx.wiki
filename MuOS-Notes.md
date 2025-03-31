@@ -7,7 +7,7 @@
     - art alignment: middle right
 - interface options
     - network: enabled
-    - content name: remove []()
+    - content name: remove /[/]/(/)
 - change default cores
     - dreamcast -> flycast
     - arcade -> fbneo
