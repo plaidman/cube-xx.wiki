@@ -35,7 +35,7 @@
 |themes|`MUOS/theme`||
 |catalogue packages|`MUOS/package/catalogue`|installable packs of boxart/splash/etc|
 |retroarch config packages|`MUOS/package/config`|installable packs of retroarch overrides|
-|languages`MUOS/language`|muos frontend languages|
+|languages|`MUOS/language`|muos frontend languages|
 |network profiles|`MUOS/network`|for quick changing wifi access points|
 |syncthing configs|`MUOS/syncthing`||
 |user init scripts|`MUOS/init`|scripts that are run when the device boots|
