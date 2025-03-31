@@ -18,29 +18,6 @@
 - tasks
     - remove dot files
 
-## Migrate to SD2
-What should I migrate to SD2?
-|setting|directory|notes|
-|-------|---------|-----|
-|system bios|`MUOS/bios`|emulator files required to run certain emulators|
-|metadata catalogue|`MUOS/info/catalogue`|boxart and splash screens|
-|friendly name system|`MUOS/info/name`|change display name for files and folders|
-|retroarch system|`MUOS/retroarch`|retroarch assets, cheats, overlays, shaders, etc|
-|retroarch configs|`MUOS/info/config`|retroarch override settings|
-|assigned core/governor system|`MUOS/info/core`|core and governor used to run games|
-|content collection|`MUOS/info/collection`|which games have been added to which collections|
-|history|`MUOS/info/history`|which games have been played recently|
-|background music|`MUOS/music`|plays in muos menus|
-|save games + save states|`MUOS/save`||
-|screenshots|`MUOS/screenshot`||
-|themes|`MUOS/theme`||
-|catalogue packages|`MUOS/package/catalogue`|installable packs of boxart/splash/etc|
-|retroarch config packages|`MUOS/package/config`|installable packs of retroarch overrides|
-|languages|`MUOS/language`|muos frontend languages|
-|network profiles|`MUOS/network`|for quick changing wifi access points|
-|syncthing configs|`MUOS/syncthing`||
-|user init scripts|`MUOS/init`|scripts that are run when the device boots|
-
 ## Playtime Tracker
 - playtime json file: `MUOS/info/track/playtime_data.json`
 - [website to visualize the data](https://joyrider3774.xyz/muosstats/)
