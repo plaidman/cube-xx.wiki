@@ -9,6 +9,9 @@
     - vengeance hunters (neo geo)
     - glory hunters (gb)
 - portmaster games
+    - blarglike (discord)
+    - a tower in the forest (discord)
+    - bytes and knights (muos)
     - scrcpy
     - minecraft games
     - two die (fix)
