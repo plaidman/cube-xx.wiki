@@ -19,56 +19,26 @@
     - remove dot files
 
 ## Migratable to SD2
-- system bios
-    - emulator files required to run certain emulators
-    - `SD/MUOS/bios`
-- metadata catalogue
-    - boxart and splash screens
-    - `SD/MUOS/info/catalogue`
-- friendly name system
-    - change display name for files and folders
-    - `SD/MUOS/info/name`
-- retroarch system
-    - retroarch assets, cheats, overlays, shaders, etc
-    - `SD/MUOS/retroarch`
-- retroarch configs
-    - retroarch override settings
-    - `SD/MUOS/info/config`
-- assigned core/governor system
-    - settings for core and governor used to run games
-    - `SD/MUOS/info/core`
-- content collection
-    - data for which games have been added to which collections
-    - `SD/MUOS/info/collection`
-- history
-    - data for which games have been played recently
-    - `SD/MUOS/info/history`
-- background music
-    - plays in muos menus
-    - `SD/MUOS/music`
-- save games + save states
-    - `SD/MUOS/save`
-- screenshots
-    - `SD/MUOS/screenshot`
-- themes
-    - `SD/MUOS/theme`
-- catalogue packages
-    - installable packs of boxart/splash/etc
-    - `SD/MUOS/package/catalogue`
-- retroarch config packages
-    - installable packs of retroarch overrides
-    - `SD/MUOS/package/config`
-- languages
-    - muos frontend languages
-    - `SD/MUOS/language`
-- network profiles
-    - for quick changing wifi access points
-    - `SD/MUOS/network`
-- syncthing configs
-    - `SD/MUOS/syncthing`
-- user init scripts
-    - scripts that are run when the device boots
-    - `SD/MUOS/init`
+|setting|directory|notes|
+|-------|---------|-----|
+|system bios|`MUOS/bios`|emulator files required to run certain emulators|
+|metadata catalogue|`MUOS/info/catalogue`|boxart and splash screens|
+|friendly name system|`MUOS/info/name`|change display name for files and folders|
+|retroarch system|`MUOS/retroarch`|retroarch assets, cheats, overlays, shaders, etc|
+|retroarch configs|`MUOS/info/config`|retroarch override settings|
+|assigned core/governor system|`MUOS/info/core`|core and governor used to run games|
+|content collection|`MUOS/info/collection`|which games have been added to which collections|
+|history|`MUOS/info/history`|which games have been played recently|
+|background music|`MUOS/music`|plays in muos menus|
+|save games + save states|`MUOS/save`||
+|screenshots|`MUOS/screenshot`||
+|themes|`MUOS/theme`||
+|catalogue packages|`MUOS/package/catalogue`|installable packs of boxart/splash/etc|
+|retroarch config packages|`MUOS/package/config`|installable packs of retroarch overrides|
+|languages`MUOS/language`|muos frontend languages|
+|network profiles|`MUOS/network`|for quick changing wifi access points|
+|syncthing configs|`MUOS/syncthing`||
+|user init scripts|`MUOS/init`|scripts that are run when the device boots|
 
 ## Playtime Tracker
 - playtime json file: `MUOS/info/track/playtime_data.json`
