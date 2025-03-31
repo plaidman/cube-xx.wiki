@@ -14,6 +14,7 @@
     - two die (fix)
     - blood (fix)
     - monolith (fix)
+    - cache the fix for drtcanada in github
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
