@@ -18,7 +18,8 @@
 - tasks
     - remove dot files
 
-## Migratable to SD2
+## Migrate to SD2
+What should I migrate to SD2?
 |setting|directory|notes|
 |-------|---------|-----|
 |system bios|`MUOS/bios`|emulator files required to run certain emulators|
