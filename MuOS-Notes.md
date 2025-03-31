@@ -18,8 +18,25 @@
 - tasks
     - remove dot files
 
-## Migrate to SD2
-- todo
+## Migrate to SD2 (wip)
+- system bios
+- metadata catalogue
+- friendly name system
+- retroarch system
+- retroarch configs
+- assigned core/governor system
+- content collection
+- history
+- background music
+- save games + save states
+- screenshots
+- themes
+- catalogue packages
+- retroarch config packages
+- languages
+- network profiles
+- syncthing configs
+- user init scripts
 
 ## Playtime Tracker
 - playtime json file: `MUOS/info/track/playtime_data.json`
