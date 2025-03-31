@@ -21,8 +21,9 @@
 ## Migrate to SD2
 - todo
 
-## Awesome Themes
-- todo
+## Playtime Tracker
+- playtime json file: `MUOS/info/track/playtime_data.json`
+- [website to visualize the data](https://joyrider3774.xyz/muosstats/)
 
 ## Awesome Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
