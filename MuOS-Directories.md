@@ -1,6 +1,6 @@
 ## Migratable Directories
 The way MuOS works for these directories (see the table below) is:
-- If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of these directories as the source of truth, and ignore any files in the corresponding directory on SD1.
+- If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of this directory as the source of truth, and ignore any files in the corresponding directory on SD1.
 - Otherwise it will fall back to using the files in the SD1 directory.
 
 ### Migrate to SD2
