@@ -32,6 +32,7 @@
     - fix the icon
     - brightness
 - muos app
+    - [bitpal](https://github.com/tenlevels/PakUI?tab=readme-ov-file#bitpal)
     - screensaver/attract app with images and video files
     - updated external flycast
 - bezel options
