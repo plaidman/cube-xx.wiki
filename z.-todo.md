@@ -1,5 +1,6 @@
 - muos themes & apps
     - update advance theme
+    - update minui theme
 - investigate stella crackling sound
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
@@ -8,7 +9,9 @@
     - project neon (neo geo)
     - vengeance hunters (neo geo)
     - glory hunters (gb)
+    - arduboy games
 - portmaster games
+    - cave crawler 2
     - blarglike (discord)
     - a tower in the forest (discord)
     - bytes and knights (muos)
