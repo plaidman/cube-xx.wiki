@@ -10,6 +10,7 @@
     - vengeance hunters (neo geo)
     - glory hunters (gb)
     - arduboy games
+    - gods (genesis)
 - portmaster games
     - cave crawler 2
     - blarglike (discord)
