@@ -4,10 +4,10 @@ The way MuOS works for these directories (see the table below) is:
 - Otherwise it will fall back to using the files in the SD1 directory.
 
 ### Migrate to SD2
-In the `settings -> storage` menu, there are several directories that can be migrated from SD1 to SD2. This will create the directory on SD2, and copy any contents (if any) from SD1 to SD2. From that point forward, any changes to SD1 won't affect anything until the *directory* on SD2 is deleted. It is not enough to just delete the files.
+In the `settings -> storage` menu, there are several directories that can be migrated from SD1 to SD2. This will create the directory on SD2, and copy any contents (if any) from SD1 to SD2. From that point forward, any changes to SD1 won't affect anything until the *directory* on SD2 is deleted. It is not enough to just delete the files. Migrating to SD2 can be a good option for backing up settings between MuOS upgrades, but there's also backup scripts in tasks, which will compress the files for faster transfer.
 
 ### Sync to SD1
-If the directory already exists in SD2, the storage menu will give you the option to sync to SD1. This will copy any changes you made in SD2 to SD1. It won't *delete* anything from any folders, so if you want to switch over to using SD1 as the source of truth, you'll have to delete the folder from SD2 using something like Dingux Commander.
+If the directory already exists in SD2, the storage menu will give you the option to sync to SD1. This will copy any changes you made in SD2 to SD1. It won't *delete* anything from any folders, so if you want to switch over to using SD1 as the source of truth, you'll have to delete the folder from SD2 using something like Dingux Commander. Syncing to SD1 isn't necessary unless you're moving from a two-card setup to a single card, or if you're placing items back to SD1 after an upgrade.
 
 ### What should I migrate to SD2?
 My recommendation is to migrate things that are modified often, or are difficult to set up on the device itself. I migrate bios, metadata catalogue, content collection, save games, screenshots, and network profiles. Your goals and uses may differ slightly.
