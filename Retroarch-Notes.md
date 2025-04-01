@@ -32,8 +32,8 @@
         - quit: start
         - show fps: Y
         - fast forward (toggle): R1
-        - slow motion (toggle): L1
-        - rewind: right stick left
+        - slow motion (toggle): right stick down
+        - rewind: L1
         - save state: R2 (right write)
         - load state: L2 (left load)
 - saving
