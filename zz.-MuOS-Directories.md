@@ -1,3 +1,5 @@
+this document was adapted and posted in [the muos community forum](https://community.muos.dev/t/storage-migration-information/46)
+
 ## Migratable Directories
 The way MuOS works for these directories (see the table below) is:
 - If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of this directory as the source of truth, and ignore any files in the corresponding directory on SD1.
