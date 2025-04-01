@@ -12,11 +12,10 @@
     - arduboy games
     - gods (genesis)
 - portmaster games
-    - cave crawler 2
+    - cave crawler 2 (discord)
     - blarglike (discord)
     - a tower in the forest (discord)
-    - bytes and knights (muos)
-    - scrcpy
+    - scrcpy (discord)
     - minecraft games
     - two die (fix)
     - blood (fix)
