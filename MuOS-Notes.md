@@ -22,9 +22,6 @@
 - playtime json file: `MUOS/info/track/playtime_data.json`
 - [website to visualize the data](https://joyrider3774.xyz/muosstats/)
 
-## Directories
-[moved to a new page](MuOS-Directories)
-
 ## Awesome Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
     - [folder boxart source](https://github.com/lehcimcramtrebor/es-theme-HEXA-HANDHELD) (hexa theme by lehcimcramtrebor)
