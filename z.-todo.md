@@ -1,7 +1,6 @@
 - muos themes & apps
     - update advance theme
     - update minui theme
-- investigate stella crackling sound
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
@@ -9,16 +8,15 @@
     - project neon (neo geo)
     - vengeance hunters (neo geo)
     - glory hunters (gb)
-    - arduboy games
-    - gods (genesis)
+    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - portmaster games
     - death road to canada start game
-    - iconoclasts audio files
     - sonic 3 air updates
     - saves location on stardew
     - cave crawler 2 (discord)
     - blarglike (discord)
     - a tower in the forest (discord)
+    - iconoclasts audio files
     - scrcpy (discord)
     - minecraft games
     - two die (fix)
