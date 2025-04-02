@@ -1,4 +1,4 @@
-## What happened to the Migrate to SD2 in Task Toolkit?
+## What happened to the Migrate to SD2 task in Task Toolkit?
 This option was removed in pixie for a more flexible and customizable set of options found in `muos settings -> storage`. See [the table below](#storage-settings) to get an idea of what each option controls.
 
 ### What should I migrate to SD2?
