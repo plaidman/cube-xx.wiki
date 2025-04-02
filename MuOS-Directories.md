@@ -5,7 +5,6 @@ This option was removed in pixie for a more flexible and customizable set of opt
 My recommendation is to migrate things that are modified often, or are difficult to set up on the device itself. I migrate bios, metadata catalogue, content collection, save games, screenshots, and network profiles. Your goals and uses may differ slightly.
 
 ## How do Migratable Directories work?
-
 The way MuOS works for these directories (see the table below) is:
 - If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of this directory as the source of truth, and ignore any files in the corresponding directory on SD1.
 - Otherwise it will fall back to using the files in the SD1 directory.
