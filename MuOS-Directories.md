@@ -24,7 +24,7 @@ My recommendation is to migrate things that are modified often, or are difficult
 |languages|`MUOS/language`|muos frontend languages|
 |network profiles|`MUOS/network`|for quick changing wifi access points|
 |syncthing configs|`MUOS/syncthing`||
-|user init scripts|`MUOS/init`|scripts that are run when the device boots|
+|user init scripts|`MUOS/init`|scripts that are executed when the device boots|
 
 ## How do Migratable Directories work?
 The way MuOS works for these directories (see the table below) is:
