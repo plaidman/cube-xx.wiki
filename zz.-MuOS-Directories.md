@@ -1,6 +1,13 @@
 this document was adapted and posted in [the muos community forum](https://community.muos.dev/t/storage-migration-information/46)
 
-## Migratable Directories
+## What happened to the Migrate to SD2 in Task Toolkit?
+This option was removed in pixie for a more flexible and customizable set of options found in settings -> storage. See the table below to get an idea of what each option controls.
+
+### What should I migrate to SD2?
+My recommendation is to migrate things that are modified often, or are difficult to set up on the device itself. I migrate bios, metadata catalogue, content collection, save games, screenshots, and network profiles. Your goals and uses may differ slightly.
+
+## How do Migratable Directories work?
+
 The way MuOS works for these directories (see the table below) is:
 - If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of this directory as the source of truth, and ignore any files in the corresponding directory on SD1.
 - Otherwise it will fall back to using the files in the SD1 directory.
@@ -10,9 +17,6 @@ In the `settings -> storage` menu, there are several directories that can be mig
 
 ### Sync to SD1
 If the directory already exists in SD2, the storage menu will give you the option to sync to SD1. This will copy any changes you made in SD2 to SD1. It won't *delete* anything from any folders, so if you want to switch over to using SD1 as the source of truth, you'll have to delete the folder from SD2 using something like Dingux Commander. Syncing to SD1 isn't necessary unless you're moving from a two-card setup to a single card, or if you're placing items back to SD1 after an upgrade.
-
-### What should I migrate to SD2?
-My recommendation is to migrate things that are modified often, or are difficult to set up on the device itself. I migrate bios, metadata catalogue, content collection, save games, screenshots, and network profiles. Your goals and uses may differ slightly.
 
 ### Storage Settings
 |storage setting|directory|notes|
