@@ -1,6 +1,4 @@
-- muos themes & apps
-    - update advance theme
-    - update minui theme
+- translate minui theme to pixie
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [wario land 4 rumble](https://www.romhacking.net/hacks/8027/)
@@ -10,7 +8,6 @@
     - glory hunters (gb)
     - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - portmaster games
-    - death road to canada start game
     - sonic 3 air updates
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
