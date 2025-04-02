@@ -1,6 +1,5 @@
 ## Playtime Tracker
-- playtime json file: `MUOS/info/track/playtime_data.json`
-- [website to visualize the data](https://joyrider3774.xyz/muosstats/)
+pluck the playtime json file from `MUOS/info/track/playtime_data.json` and upload it to [this website](https://joyrider3774.xyz/muosstats/)  to visualize the data.
 
 ## Awesome Apps
 - [scrappy](https://github.com/gabrielfvale/scrappy/releases)
