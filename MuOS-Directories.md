@@ -1,5 +1,3 @@
-this document was adapted and posted in [the muos community forum](https://community.muos.dev/t/storage-migration-information/46)
-
 ## What happened to the Migrate to SD2 in Task Toolkit?
 This option was removed in pixie for a more flexible and customizable set of options found in settings -> storage. See [the table below](#storage-settings) to get an idea of what each option controls.
 
@@ -41,4 +39,4 @@ If the directory already exists in SD2, the storage menu will give you the optio
 |user init scripts|`MUOS/init`|scripts that are run when the device boots|
 
 ## Unionable Directories
-Aside from the migratable directories listed above, Muos also uses a union directory to combine the contents of SD1 and SD2 for the `/roms` and `/ports` directories. That way you'll see all files from both SDs in the content explorer. `/archive` is technically not a union directory, but you will see all files from both SD cards in the archive tool.
+Aside from the migratable directories listed above, Muos also uses a union directory to combine the contents of SD1 and SD2 for the `/roms` and `/ports` directories. That way you'll see all files from both SDs in the content explorer. `/archive` and `/backup` are technically not union directories, but you will see all files from both SD cards in the archive tool.
