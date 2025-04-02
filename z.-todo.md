@@ -12,6 +12,8 @@
 - portmaster games
     - death road to canada start game
     - sonic 3 air updates
+        - scripts dir issues?
+        - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
     - saves location on stardew
     - cave crawler 2 (discord)
     - blarglike (discord)
