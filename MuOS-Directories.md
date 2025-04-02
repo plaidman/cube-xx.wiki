@@ -27,7 +27,7 @@ My recommendation is to migrate things that are modified often, or are difficult
 |user init scripts|`MUOS/init`|scripts that are executed when the device boots|
 
 ## How do Migratable Directories work?
-The way MuOS works for these directories (see the table below) is:
+The way MuOS works for these directories is:
 - If the directory exists on SD2 (even if it's empty), MuOS will treat the contents of this directory as the source of truth, and ignore any files in the corresponding directory on SD1.
 - Otherwise it will fall back to using the files in the SD1 directory.
 
