@@ -38,5 +38,5 @@ If the directory already exists in SD2, the storage menu will give you the optio
 |syncthing configs|`MUOS/syncthing`||
 |user init scripts|`MUOS/init`|scripts that are run when the device boots|
 
-## Unionable Directories
+## What are Union Directories?
 Aside from the migratable directories listed above, Muos also uses a union directory to combine the contents of SD1 and SD2 for the `/roms` and `/ports` directories. That way you'll see all files from both SDs in the content explorer. `/archive` and `/backup` are technically not union directories, but you will see all files from both SD cards in the archive tool.
