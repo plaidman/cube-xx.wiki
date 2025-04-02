@@ -1,7 +1,7 @@
 this document was adapted and posted in [the muos community forum](https://community.muos.dev/t/storage-migration-information/46)
 
 ## What happened to the Migrate to SD2 in Task Toolkit?
-This option was removed in pixie for a more flexible and customizable set of options found in settings -> storage. See [the table below](https://github.com/plaidman/cube-xx/wiki/zz.-MuOS-Directories#storage-settings) to get an idea of what each option controls.
+This option was removed in pixie for a more flexible and customizable set of options found in settings -> storage. See [the table below](#storage-settings) to get an idea of what each option controls.
 
 ### What should I migrate to SD2?
 My recommendation is to migrate things that are modified often, or are difficult to set up on the device itself. I migrate bios, metadata catalogue, content collection, save games, screenshots, and network profiles. Your goals and uses may differ slightly.
