@@ -21,6 +21,9 @@ in 2ship2harkinian.json, in gSettings block add the following:
 },
 ```
 
+## Sonic 3 AIR
+Press L1/R1 to adjust aspect ratio. This may be fixable in the .sh file but there's a problem with the provided scripts and the game won't run for me to test.
+
 ## Sonic CD
 in settings.ini
 
