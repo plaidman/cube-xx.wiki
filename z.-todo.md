@@ -2,8 +2,8 @@
     - sonic 3 air updates
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
-    - cave crawler 2 (discord)
-    - a tower in the forest (discord)
+    - [cave crawler 2](https://discord.com/channels/1122861252088172575/1356592866234994688)
+    - [a tower in the forest](https://discord.com/channels/1122861252088172575/1294786751776296960)
     - iconoclasts audio files in readme
     - scrcpy (discord)
     - minecraft games
