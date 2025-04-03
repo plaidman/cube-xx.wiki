@@ -49,6 +49,7 @@ pluck the playtime json file from `MUOS/info/track/playtime_data.json` and uploa
     - /opt/muos/script/mux/hotkey.sh
 
 ## Translate MinUIfied theme to pixie
+- add version.txt with contents `2502.0`
 - move `font`, `glyph`, `image`, and `scheme` to new folder `720x720`
 - rename all `scheme` .txt files to .ini
 - copy `scheme/default.ini` to `muxconnect.ini` and `muxcustom.ini`
