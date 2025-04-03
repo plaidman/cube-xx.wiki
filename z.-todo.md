@@ -1,13 +1,3 @@
-- translate minui theme to pixie
-    - CONTENT_SIZE_TO_CONTENT
-    - https://muos.dev/themes/scheme.html
-- console games
-    - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
-    - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
-    - glory hunters (gb)
-    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - portmaster games
     - sonic 3 air updates
         - scripts dir issues?
@@ -23,6 +13,13 @@
     - blood (fix)
     - monolith (fix)
     - cache the fix for drtcanada in github
+- console games
+    - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
+    - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
+    - glory hunters (gb)
+    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
