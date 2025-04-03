@@ -1,5 +1,6 @@
 - translate minui theme to pixie
     - CONTENT_SIZE_TO_CONTENT
+    - https://muos.dev/themes/scheme.html
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
