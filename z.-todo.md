@@ -2,17 +2,15 @@
     - sonic 3 air updates
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
-    - saves location on stardew
+    - test to see if balatro sh fix is live
     - cave crawler 2 (discord)
-    - blarglike (discord)
     - a tower in the forest (discord)
-    - iconoclasts audio files
+    - iconoclasts audio files in readme
     - scrcpy (discord)
     - minecraft games
     - two die (fix)
     - blood (fix)
     - monolith (fix)
-    - cache the fix for drtcanada in github
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
