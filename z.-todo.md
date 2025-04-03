@@ -2,7 +2,6 @@
     - sonic 3 air updates
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
-    - test to see if balatro sh fix is live
     - cave crawler 2 (discord)
     - a tower in the forest (discord)
     - iconoclasts audio files in readme
