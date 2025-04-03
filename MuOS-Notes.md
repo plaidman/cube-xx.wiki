@@ -51,8 +51,8 @@ pluck the playtime json file from `MUOS/info/track/playtime_data.json` and uploa
 ## Translate MinUIfied theme to pixie
 - add version.txt with contents `2502.0`
 - move `font`, `glyph`, `image`, `scheme`, and `preview.png` to new folder `720x720`
+- rename `image/wall/muxfavourite.png` to `muxcollect.png`
+- rename `image/static/muxlaunch/favourite.png` to `collection.png`
 - rename all `scheme` .txt files to .ini
 - copy `scheme/default.ini` to `muxconnect.ini` and `muxcustom.ini`
     - change `CONTENT_SIZE_TO_CONTENT=0` for both
-- rename `image/wall/muxfavourite.png` to `muxcollect.png`
-- rename `image/static/muxlaunch/favourite.png` to `collection.png`
