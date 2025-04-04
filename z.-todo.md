@@ -8,6 +8,7 @@
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
     - [iconoclasts audio files and console command in port.json](https://retrogamecorps.com/2021/11/27/guide-iconoclasts-on-retro-handhelds-via-portmaster/)
     - [add egs celeste into readme](https://github.com/PortsMaster/PortMaster-New/issues/1392)
+    - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
     - scrcpy (discord)
     - minecraft games
     - two die (fix)
