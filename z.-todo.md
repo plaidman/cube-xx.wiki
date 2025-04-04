@@ -1,5 +1,5 @@
 - portmaster games
-    - sonic 3 air updates
+    - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
     - [cave crawler 2](https://discord.com/channels/1122861252088172575/1356592866234994688)
