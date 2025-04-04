@@ -5,6 +5,7 @@
     - [cave crawler 2](https://discord.com/channels/1122861252088172575/1356592866234994688)
     - [a tower in the forest](https://discord.com/channels/1122861252088172575/1294786751776296960)
     - [crashlands](https://discord.com/channels/1122861252088172575/1357509474750824538)
+    - [nuclear throne mobile](https://discord.com/channels/1122861252088172575/1357696720649322547)
     - [iconoclasts audio files and console command in port.json](https://retrogamecorps.com/2021/11/27/guide-iconoclasts-on-retro-handhelds-via-portmaster/)
     - [add egs celeste into readme](https://github.com/PortsMaster/PortMaster-New/issues/1392)
     - scrcpy (discord)
