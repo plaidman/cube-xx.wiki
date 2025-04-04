@@ -36,15 +36,7 @@
     - other bezel packs that I downloaded
     - https://github.com/Vidnez/Boxart-Bezels/tree/master
     - https://discord.com/channels/1152022492001603615/1296253679401177180/1337535009044566096
-- portmaster ideas
-    - possession
-    - wizard school dropout
-    - cauldron crisis
-    - you struck gold
-    - randomax
+z- portmaster ideas
     - takara cards
-    - v-hunter
-    - demonstier
-    - nothing (game jam)
 - shopping list
     - buy hdmi adapter
