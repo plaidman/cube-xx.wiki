@@ -3,7 +3,6 @@
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
     - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
-    - [nuclear throne mobile](https://discord.com/channels/1122861252088172575/1357696720649322547)
     - scrcpy (discord)
     - minecraft games
     - two die (fix)
