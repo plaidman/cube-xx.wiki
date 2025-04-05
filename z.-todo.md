@@ -1,6 +1,6 @@
 - package up vectrex bezels into muxzip
 - [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
-- split atari 800 into its own system in muos
+- [split atari 800 into its own system in muos](https://community.muos.dev/t/split-atari-800-out-as-its-own-system/54)
 - console games
     - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
     - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
