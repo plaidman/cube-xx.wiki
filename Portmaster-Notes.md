@@ -2,7 +2,7 @@
 [port testing spreadsheet](https://docs.google.com/spreadsheets/d/1pGV1kEK63fzKit5SvMO25HkaVVO2JYJVZXYtZ518Am4)
 
 ## Crashlands
-mess with main menu and in-game scaling settings to get bigger UI
+mess with main menu and in-game scaling settings to get bigger UI. setting does not get saved unfortunately
 
 ## Death Road to Canada
 replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` with [this file](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474) to help with the final level lagging.
