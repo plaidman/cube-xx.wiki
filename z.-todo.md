@@ -1,3 +1,11 @@
+- package up vectrex bezels into muxzip
+- console games
+    - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
+    - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
+    - glory hunters (gb)
+    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - portmaster games
     - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
         - scripts dir issues?
@@ -8,13 +16,6 @@
     - two die (fix)
     - blood (fix)
     - monolith (fix)
-- console games
-    - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
-    - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
-    - glory hunters (gb)
-    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
