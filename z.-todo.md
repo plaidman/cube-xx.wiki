@@ -1,12 +1,4 @@
 - [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
-- console games
-    - [blazeblack redux](https://drive.google.com/drive/folders/0B-zmEVN0Mas6Q3lLbDJDaWNyaVU?resourcekey=0-o98YGOlDJ0JVXXjxoHprIA)
-    - [sacred gold](https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/)
-    - project neon (neo geo)
-    - vengeance hunters (neo geo)
-    - glory hunters (gb)
-    - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
-    - super mario pokemon
 - portmaster games
     - test to see if any patch logs appear with celeste
     - slime 3k
@@ -19,6 +11,10 @@
     - two die (fix)
     - blood (fix)
     - monolith (fix)
+- console games
+    - project neon (neo geo)
+    - vengeance hunters (neo geo)
+    - glory hunters (gb)
 - day/night mode app
     - sunrise/sunset api
     - save and cache once per day
