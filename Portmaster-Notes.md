@@ -10,7 +10,7 @@ replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` 
 ## Mario 64 (render96ex)
 for 1:1 aspect ratio, change hacksdl.720x720.conf, change `SIZE_H = 540` to `720`. This reduces FOV a little bit, but removes the janky black bar at the top of the screen.
 
-## nuclear throne mobile
+## Nuclear Throne Mobile
 - switch to windowed mode, turn off sideart, back to fullscreen
 - switch controller icons to nintendo
 
