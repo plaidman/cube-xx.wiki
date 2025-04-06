@@ -8,7 +8,9 @@
     - vengeance hunters (neo geo)
     - glory hunters (gb)
     - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
+    - super mario pokemon
 - portmaster games
+    - slime 3k
     - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
         - scripts dir issues?
         - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
