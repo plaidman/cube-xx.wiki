@@ -10,6 +10,7 @@
     - [arduboy games](https://www.bloggingadeadhorse.com/cart/Cart.html)
     - super mario pokemon
 - portmaster games
+    - test to see if any patch logs appear with celeste
     - slime 3k
     - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
         - scripts dir issues?
