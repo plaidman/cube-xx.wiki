@@ -10,6 +10,11 @@ replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` 
 ## Mario 64 (render96ex)
 for 1:1 aspect ratio, change hacksdl.720x720.conf, change `SIZE_H = 540` to `720`. This reduces FOV a little bit, but removes the janky black bar at the top of the screen.
 
+## nuclear throne mobile
+edit `saves/NuclearThrone.sav`, change:
+- options_gamepad_type=0.0
+- options_sideart=0.0
+
 ## Ship of Harkinian 2
 in 2ship2harkinian.json, in gSettings block add the following:
 
