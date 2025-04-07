@@ -1,5 +1,6 @@
 - [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
 - portmaster games
+    - [mr platformer](https://discord.com/channels/1122861252088172575/1180098288624603146)
     - test to see if any patch logs appear with celeste
     - slime 3k
     - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
