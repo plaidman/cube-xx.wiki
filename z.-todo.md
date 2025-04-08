@@ -2,9 +2,8 @@
 - portmaster games
     - [dicey dungeons](https://discord.com/channels/1122861252088172575/1359080717400936458)
     - [mr platformer](https://discord.com/channels/1122861252088172575/1180098288624603146)
-    - [sonic 3 air updates](https://discord.com/channels/1122861252088172575/1275834696244264960)
-        - update [this line](https://github.com/PortsMaster/PortMaster-New/blob/main/ports/sonic3air/Sonic%203%20AIR.sh#L45) to update GameScreen in config.json
     - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
+    - [steamworld heist](https://discord.com/channels/1122861252088172575/1359248821774979092)
     - scrcpy (discord)
     - minecraft games
     - two die (fix)
