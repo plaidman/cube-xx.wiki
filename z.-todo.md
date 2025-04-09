@@ -5,7 +5,6 @@
     - [dicey dungeons](https://discord.com/channels/1122861252088172575/1359080717400936458)
     - [steamworld heist](https://discord.com/channels/1122861252088172575/1359248821774979092)
     - minecraft games?
-    - [scrcpy](https://discord.com/channels/1122861252088172575/1348695506771251270)
     - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
     - two die (fix)
     - blood (fix)
