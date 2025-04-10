@@ -3,6 +3,7 @@
 - PR vectrex overlays
 - mark keysite sales on portmaster csv
 - portmaster games
+    - ships of harkinian updates
     - [snek](https://discord.com/channels/1122861252088172575/1359783226725503116)
     - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854) ([gog](https://www.gog.com/en/game/steamworld_dig))
     - auto detect screen ratio for sonic 3 air
