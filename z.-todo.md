@@ -1,6 +1,7 @@
 - [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
 - [new minui colors](https://discord.com/channels/1152022492001603615/1297343989862760520/1358149571351547914)
 - PR vectrex overlays
+- auto detect screen ratio for sonic 3 air 
 - portmaster games
     - [dicey dungeons](https://discord.com/channels/1122861252088172575/1359080717400936458)
     - [steamworld heist](https://discord.com/channels/1122861252088172575/1359248821774979092)
