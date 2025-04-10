@@ -10,7 +10,6 @@
     - steamworld heist DLC from steam
     - steamworld dig 2 ([gog](https://www.gog.com/en/game/steamworld_dig_2))
     - minecraft games?
-    - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
     - two die (fix)
     - blood (fix)
     - monolith (fix)
