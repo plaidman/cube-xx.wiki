@@ -3,10 +3,10 @@
 - PR vectrex overlays
 - mark keysite sales on portmaster csv
 - portmaster games
-    - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854)
+    - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854) ([gog](https://www.gog.com/en/game/steamworld_dig))
     - auto detect screen ratio for sonic 3 air
     - steamworld heist DLC from steam
-    - steamworld dig 2
+    - steamworld dig 2 ([gog](https://www.gog.com/en/game/steamworld_dig_2))
     - minecraft games?
     - [don't starve](https://discord.com/channels/1122861252088172575/1288511120059007069)
     - two die (fix)
