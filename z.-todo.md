@@ -9,6 +9,7 @@
     - auto detect screen ratio for sonic 3 air
     - steamworld heist DLC from steam
     - steamworld dig 2 ([gog](https://www.gog.com/en/game/steamworld_dig_2))
+    - steamworld quest?
     - minecraft games?
     - two die (fix)
     - blood (fix)
