@@ -7,6 +7,9 @@ mess with main menu and in-game scaling settings to get bigger UI. setting does 
 ## Death Road to Canada
 replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` with [this file](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474) to help with the final level lagging.
 
+## Guns of Fury
+might be stretched. comment [this line](https://github.com/JeodC/PortMaster-GunsOfFury/blob/main/gunsoffury/tools/patchscript#L87) to disable stretching. this technique might be applicable to other GMS stretched games.
+
 ## Mario 64 (render96ex)
 for 1:1 aspect ratio, change hacksdl.720x720.conf, change `SIZE_H = 540` to `720`. This reduces FOV a little bit, but removes the janky black bar at the top of the screen.
 
