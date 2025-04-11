@@ -26,7 +26,7 @@ in 2ship2harkinian.json, in gSettings block add the following:
 ```
 
 ## Sonic 3 AIR
-Classic Mode mod controls 4:3 mode. You can change the default value in mod.json to 336 to play fullscreen on 3:2 (34xx) screens.
+Classic Mode mod controls aspect ratio mode.
 
 ## Sonic CD
 in settings.ini
