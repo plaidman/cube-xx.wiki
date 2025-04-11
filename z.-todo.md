@@ -1,6 +1,4 @@
 - [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
-- [new minui colors](https://discord.com/channels/1152022492001603615/1297343989862760520/1358149571351547914)
-- PR vectrex overlays
 - portmaster games
     - [snek](https://discord.com/channels/1122861252088172575/1359783226725503116)
     - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854) ([gog](https://www.gog.com/en/game/steamworld_dig))
