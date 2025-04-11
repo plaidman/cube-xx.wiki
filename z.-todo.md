@@ -5,7 +5,6 @@
     - ships of harkinian updates
     - [snek](https://discord.com/channels/1122861252088172575/1359783226725503116)
     - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854) ([gog](https://www.gog.com/en/game/steamworld_dig))
-    - auto detect screen ratio for sonic 3 air
     - steamworld heist DLC from steam
     - steamworld dig 2 ([gog](https://www.gog.com/en/game/steamworld_dig_2))
     - steamworld quest?
