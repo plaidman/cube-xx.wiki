@@ -29,7 +29,7 @@ in 2ship2harkinian.json, in gSettings block add the following:
 ```
 
 ## Sonic 3 AIR
-Classic Mode mod controls aspect ratio mode.
+aspect ratio is controlled via a mod. turn on bilinear filtering in video menu.
 
 ## Sonic CD
 in settings.ini
