@@ -1,4 +1,4 @@
-- [new layout for scrappy](https://discord.com/channels/1152022492001603615/1350898940471676928)
+- [new layout for scrappy](https://github.com/ebzero/garlic-onion-skraper-mix/blob/main/Garlic-Onion-Mix/Garlic-Onion-Mix.xml)
 - portmaster games
     - [snek](https://discord.com/channels/1122861252088172575/1359783226725503116)
     - [steamworld dig](https://discord.com/channels/1122861252088172575/1359570383510175854) ([gog](https://www.gog.com/en/game/steamworld_dig))
