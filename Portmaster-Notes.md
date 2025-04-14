@@ -1,6 +1,9 @@
 ## Port List
 [port testing spreadsheet](https://docs.google.com/spreadsheets/d/1pGV1kEK63fzKit5SvMO25HkaVVO2JYJVZXYtZ518Am4)
 
+## Stretched Games
+- utmt: try opening in utmt and tick the scale checkbox under general flags.
+
 ## Crashlands
 mess with main menu and in-game scaling settings to get bigger UI. setting does not get saved unfortunately
 
