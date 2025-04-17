@@ -1,4 +1,5 @@
 - [new layout for scrappy](https://github.com/ebzero/garlic-onion-skraper-mix/blob/main/Garlic-Onion-Mix/Garlic-Onion-Mix.xml)
+- [pr this fix](https://discord.com/channels/1152022492001603615/1255863517198815282/1313608497228812288)
 - portmaster games
     - steamworld dig 2 ([gog](https://www.gog.com/en/game/steamworld_dig_2))
     - steamworld quest?
