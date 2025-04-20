@@ -1,6 +1,9 @@
 ## Port List
 [port testing spreadsheet](https://docs.google.com/spreadsheets/d/1pGV1kEK63fzKit5SvMO25HkaVVO2JYJVZXYtZ518Am4)
 
+## Apotris
+settings -> video: integer scale off, scale auto. menu is cut off but screen is more filled
+
 ## Crashlands
 mess with main menu and in-game scaling settings to get bigger UI. setting does not get saved unfortunately
 
