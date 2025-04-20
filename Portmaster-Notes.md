@@ -7,8 +7,8 @@ settings -> video: integer scale off, scale auto. menu is cut off but screen is 
 ## Crashlands
 mess with main menu and in-game scaling settings to get bigger UI. setting does not get saved unfortunately
 
-## Death Road to Canada
-replace `deathroad/deathforth/events/exterior/region/canada-crossing-region.df` with [this file](https://discord.com/channels/1122861252088172575/1351556611520594084/1355286895688548474) to help with the final level lagging. this change has been PRd
+## Guns of Fury
+turn on rumble in settings, and modify controls
 
 ## Isles of Sea and Sky
 to fix the stretching: "open it up in utmt and tick the scale checkbox under general flags it'll go back to maintaining aspect" -jeod
