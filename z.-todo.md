@@ -1,7 +1,9 @@
 - pr new layout for scrappy
 - scrape images for "folders" folder
 - [pr this fix](https://discord.com/channels/1152022492001603615/1255863517198815282/1313608497228812288)
+- clean up cached portmaster ports
 - portmaster games
+    - sokoplan
     - pokemmo
     - steamworld quest?
     - minecraft games?
