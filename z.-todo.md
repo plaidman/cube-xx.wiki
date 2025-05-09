@@ -6,6 +6,7 @@
     - sokoplan
     - pokemmo
     - Canabalt-hf
+    - dust elysian trail
     - steamworld quest?
     - minecraft games?
     - two die (fix)
