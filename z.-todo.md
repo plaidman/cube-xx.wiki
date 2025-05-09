@@ -5,6 +5,7 @@
 - portmaster games
     - sokoplan
     - pokemmo
+    - Canabalt-hf
     - steamworld quest?
     - minecraft games?
     - two die (fix)
